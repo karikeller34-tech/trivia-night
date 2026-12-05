@@ -38,7 +38,7 @@
   {
     "id": "movies-television-4",
     "category": "Movies & Television",
-    "question": "Which 1993 film features a boy left at home while his family travels to Florida?",
+    "question": "Which 1992 film features a boy who accidentally travels to New York while his family flies to Florida?",
     "options": [
       "Home Alone 2: Lost in New York",
       "The Wizard of Oz",
@@ -206,7 +206,7 @@
   {
     "id": "movies-television-18",
     "category": "Movies & Television",
-    "question": "Which film follows four women in a New York City singing group led by Deloris Van Cartier?",
+    "question": "Which comedy follows a singer named Deloris Van Cartier who hides in a convent and leads its choir?",
     "options": [
       "Sister Act",
       "The Wizard of Oz",
@@ -1394,7 +1394,7 @@
   {
     "id": "people-pop-culture-1",
     "category": "People & Pop Culture",
-    "question": "Who is famous for saying “That's one small step for man” during the Moon landing?",
+    "question": "Who famously said “That's one small step for man” during the Apollo 11 Moon landing?",
     "options": [
       "Neil Armstrong",
       "Oprah Winfrey",
@@ -3026,7 +3026,7 @@
   {
     "id": "bible-18",
     "category": "Bible",
-    "question": "Who was called the disciple whom Jesus loved in the Gospel of John?",
+    "question": "According to traditional Christian interpretation, which apostle is identified as the disciple Jesus loved in the Gospel of John?",
     "options": [
       "John",
       "Solomon",
@@ -3158,7 +3158,7 @@
   {
     "id": "bible-29",
     "category": "Bible",
-    "question": "Which Gospel includes the parable of the Good Samaritan?",
+    "question": "Which Gospel contains the parable of the Good Samaritan?",
     "options": [
       "Luke",
       "Esther",
@@ -3896,6 +3896,2106 @@
       "Taboo",
       "Rubik's Cube",
       "Simon"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-1",
+    "category": "Movies & Television",
+    "question": "Which 1982 film features an alien who wants to phone home?",
+    "options": [
+      "E.T. the Extra-Terrestrial",
+      "The Matrix",
+      "Inside Out",
+      "Ratatouille"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-2",
+    "category": "Movies & Television",
+    "question": "Which 1999 film features a simulated reality called the Matrix?",
+    "options": [
+      "The Matrix",
+      "Raiders of the Lost Ark",
+      "All the President's Men",
+      "Ferris Bueller's Day Off"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-3",
+    "category": "Movies & Television",
+    "question": "Which film features a hobbit named Frodo carrying a powerful ring?",
+    "options": [
+      "The Lord of the Rings: The Fellowship of the Ring",
+      "Raiders of the Lost Ark",
+      "All the President's Men",
+      "Ferris Bueller's Day Off"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-4",
+    "category": "Movies & Television",
+    "question": "Which film follows a young mermaid named Ariel?",
+    "options": [
+      "The Little Mermaid",
+      "Raiders of the Lost Ark",
+      "All the President's Men",
+      "Ferris Bueller's Day Off"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-5",
+    "category": "Movies & Television",
+    "question": "Which film features an archaeologist searching for the Ark of the Covenant?",
+    "options": [
+      "Raiders of the Lost Ark",
+      "The Matrix",
+      "Inside Out",
+      "Ratatouille"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-6",
+    "category": "Movies & Television",
+    "question": "Which film stars Julie Andrews as Maria, a governess to seven children?",
+    "options": [
+      "The Sound of Music",
+      "The Terminator",
+      "Legally Blonde",
+      "The Lord of the Rings: The Fellowship of the Ring"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-7",
+    "category": "Movies & Television",
+    "question": "Which film features a time-traveling police cyborg played by Arnold Schwarzenegger?",
+    "options": [
+      "The Terminator",
+      "Raiders of the Lost Ark",
+      "All the President's Men",
+      "Ferris Bueller's Day Off"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-8",
+    "category": "Movies & Television",
+    "question": "Which film follows a journalist investigating the Watergate scandal, based on Woodward and Bernstein?",
+    "options": [
+      "All the President's Men",
+      "The Little Mermaid",
+      "The Sound of Music",
+      "Raiders of the Lost Ark"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-9",
+    "category": "Movies & Television",
+    "question": "Which 1995 film features the line “As if!” spoken by Cher Horowitz?",
+    "options": [
+      "Clueless",
+      "The Little Mermaid",
+      "The Sound of Music",
+      "Raiders of the Lost Ark"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-10",
+    "category": "Movies & Television",
+    "question": "Which movie features a panda named Po training in martial arts?",
+    "options": [
+      "Kung Fu Panda",
+      "Raiders of the Lost Ark",
+      "All the President's Men",
+      "Ferris Bueller's Day Off"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-11",
+    "category": "Movies & Television",
+    "question": "Which film features the character Elle Woods attending Harvard Law School?",
+    "options": [
+      "Legally Blonde",
+      "Ratatouille",
+      "Mary Poppins",
+      "Kung Fu Panda"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-12",
+    "category": "Movies & Television",
+    "question": "Which film centers on a high school student named Ferris who skips school in Chicago?",
+    "options": [
+      "Ferris Bueller's Day Off",
+      "The Little Mermaid",
+      "The Sound of Music",
+      "Raiders of the Lost Ark"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-13",
+    "category": "Movies & Television",
+    "question": "Which movie features a nanny named Mary Poppins who arrives with an umbrella?",
+    "options": [
+      "Mary Poppins",
+      "Clueless",
+      "E.T. the Extra-Terrestrial",
+      "The Matrix"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-14",
+    "category": "Movies & Television",
+    "question": "Which film follows a girl named Riley and the emotions inside her mind?",
+    "options": [
+      "Inside Out",
+      "The Terminator",
+      "Legally Blonde",
+      "The Lord of the Rings: The Fellowship of the Ring"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-15",
+    "category": "Movies & Television",
+    "question": "Which film follows a rat named Remy who dreams of becoming a chef?",
+    "options": [
+      "Ratatouille",
+      "Raiders of the Lost Ark",
+      "All the President's Men",
+      "Ferris Bueller's Day Off"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-16",
+    "category": "Movies & Television",
+    "question": "Which sitcom features the family of Homer, Marge, Bart, Lisa and Maggie?",
+    "options": [
+      "The Simpsons",
+      "Gilmore Girls",
+      "The Walking Dead",
+      "Friends"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-17",
+    "category": "Movies & Television",
+    "question": "Which comedy features Michael Scott as the manager of a paper company's Scranton branch?",
+    "options": [
+      "The Office",
+      "The Walking Dead",
+      "Friends",
+      "The Voice"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-18",
+    "category": "Movies & Television",
+    "question": "Which TV series follows six friends living in Manhattan, including Monica and Chandler?",
+    "options": [
+      "Friends",
+      "The Walking Dead",
+      "The Voice",
+      "Jeopardy!"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-19",
+    "category": "Movies & Television",
+    "question": "Which sitcom stars Lucille Ball as Lucy Ricardo?",
+    "options": [
+      "I Love Lucy",
+      "Friends",
+      "The Voice",
+      "Jeopardy!"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-20",
+    "category": "Movies & Television",
+    "question": "Which show is set in the town of Stars Hollow and centers on Lorelai and Rory?",
+    "options": [
+      "Gilmore Girls",
+      "Friends",
+      "The Voice",
+      "Jeopardy!"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-21",
+    "category": "Movies & Television",
+    "question": "Which television show features a giant red chair turning around during blind auditions?",
+    "options": [
+      "The Voice",
+      "The Walking Dead",
+      "Friends",
+      "Jeopardy!"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-22",
+    "category": "Movies & Television",
+    "question": "Which show features a host reading clues and three contestants answering with questions?",
+    "options": [
+      "Jeopardy!",
+      "The Walking Dead",
+      "Friends",
+      "The Voice"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-23",
+    "category": "Movies & Television",
+    "question": "Which sitcom features a family living in Bel-Air after a teen moves from Philadelphia?",
+    "options": [
+      "The Fresh Prince of Bel-Air",
+      "The Walking Dead",
+      "Friends",
+      "The Voice"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-24",
+    "category": "Movies & Television",
+    "question": "Which reality show has home cooks compete in timed challenges judged by celebrity chefs?",
+    "options": [
+      "MasterChef",
+      "The Walking Dead",
+      "Friends",
+      "The Voice"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-25",
+    "category": "Movies & Television",
+    "question": "Which series follows a small-town sheriff named Rick Grimes after a zombie outbreak?",
+    "options": [
+      "The Walking Dead",
+      "Friends",
+      "The Voice",
+      "Jeopardy!"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-26",
+    "category": "Movies & Television",
+    "question": "Which movie character says “To infinity and beyond!”?",
+    "options": [
+      "Buzz Lightyear",
+      "Captain America",
+      "Olaf",
+      "Yoda"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-27",
+    "category": "Movies & Television",
+    "question": "Which movie character carries a whip and wears a fedora while hunting archaeological treasures?",
+    "options": [
+      "Indiana Jones",
+      "Rapunzel",
+      "Jack Sparrow",
+      "Harry Potter"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-28",
+    "category": "Movies & Television",
+    "question": "Which animated character is a snowman who loves warm hugs?",
+    "options": [
+      "Olaf",
+      "Jack Sparrow",
+      "Harry Potter",
+      "Indiana Jones"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-29",
+    "category": "Movies & Television",
+    "question": "Which fictional character is a pirate captain aboard the Black Pearl?",
+    "options": [
+      "Jack Sparrow",
+      "Olaf",
+      "Yoda",
+      "Thor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-30",
+    "category": "Movies & Television",
+    "question": "Which superhero carries a shield with a star on it?",
+    "options": [
+      "Captain America",
+      "Olaf",
+      "Yoda",
+      "Thor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-31",
+    "category": "Movies & Television",
+    "question": "Which Disney character has very long magical hair and lives in a tower?",
+    "options": [
+      "Rapunzel",
+      "Buzz Lightyear",
+      "Captain America",
+      "Olaf"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-32",
+    "category": "Movies & Television",
+    "question": "Which character in Star Wars is a Jedi master known for speaking in unusual word order?",
+    "options": [
+      "Yoda",
+      "Captain America",
+      "Olaf",
+      "Thor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-33",
+    "category": "Movies & Television",
+    "question": "Which movie character works as an ogre and marries Princess Fiona?",
+    "options": [
+      "Shrek",
+      "Olaf",
+      "Yoda",
+      "Thor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-34",
+    "category": "Movies & Television",
+    "question": "Which superhero uses a hammer called Mjolnir?",
+    "options": [
+      "Thor",
+      "Rapunzel",
+      "Jack Sparrow",
+      "Harry Potter"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-extra-35",
+    "category": "Movies & Television",
+    "question": "Which fictional character is a young wizard with a lightning-shaped scar?",
+    "options": [
+      "Harry Potter",
+      "Jack Sparrow",
+      "Indiana Jones",
+      "Buzz Lightyear"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-1",
+    "category": "Music",
+    "question": "Which artist recorded the hit “Like a Prayer”?",
+    "options": [
+      "Madonna",
+      "Adele",
+      "Beyoncé",
+      "Elton John"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-2",
+    "category": "Music",
+    "question": "Which singer recorded “All I Want for Christmas Is You” in 1994?",
+    "options": [
+      "Mariah Carey",
+      "Adele",
+      "Madonna",
+      "Beyoncé"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-3",
+    "category": "Music",
+    "question": "Who released the album 21 featuring “Someone Like You”?",
+    "options": [
+      "Adele",
+      "Kelly Clarkson",
+      "Madonna",
+      "Beyoncé"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-4",
+    "category": "Music",
+    "question": "Which performer recorded “Tiny Dancer”?",
+    "options": [
+      "Elton John",
+      "Mariah Carey",
+      "Dolly Parton",
+      "Garth Brooks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-5",
+    "category": "Music",
+    "question": "Which singer had a hit with “9 to 5”?",
+    "options": [
+      "Dolly Parton",
+      "Kelly Clarkson",
+      "Adele",
+      "Madonna"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-6",
+    "category": "Music",
+    "question": "Who recorded “The Dance” as a hit in 1990?",
+    "options": [
+      "Garth Brooks",
+      "Elton John",
+      "Katy Perry",
+      "The Weeknd"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-7",
+    "category": "Music",
+    "question": "Which singer had a hit with “Firework”?",
+    "options": [
+      "Katy Perry",
+      "Mariah Carey",
+      "Dolly Parton",
+      "Garth Brooks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-8",
+    "category": "Music",
+    "question": "Which artist sang “Easy on Me”?",
+    "options": [
+      "Adele",
+      "Madonna",
+      "Beyoncé",
+      "Elton John"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-9",
+    "category": "Music",
+    "question": "Which artist sang “Since U Been Gone”?",
+    "options": [
+      "Kelly Clarkson",
+      "Adele",
+      "Madonna",
+      "Beyoncé"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-10",
+    "category": "Music",
+    "question": "Who released “Man! I Feel Like a Woman!”?",
+    "options": [
+      "Shania Twain",
+      "Elton John",
+      "Katy Perry",
+      "The Weeknd"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-11",
+    "category": "Music",
+    "question": "Who recorded “Blinding Lights”?",
+    "options": [
+      "The Weeknd",
+      "Adele",
+      "Madonna",
+      "Beyoncé"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-12",
+    "category": "Music",
+    "question": "Who recorded “Thinking Out Loud”?",
+    "options": [
+      "Ed Sheeran",
+      "Adele",
+      "Madonna",
+      "Beyoncé"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-13",
+    "category": "Music",
+    "question": "Who sang “All of Me” as a 2013 ballad?",
+    "options": [
+      "John Legend",
+      "Kelly Clarkson",
+      "Adele",
+      "Madonna"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-14",
+    "category": "Music",
+    "question": "Who recorded “Crazy in Love” featuring Jay-Z?",
+    "options": [
+      "Beyoncé",
+      "Madonna",
+      "Elton John",
+      "Katy Perry"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-15",
+    "category": "Music",
+    "question": "Which singer recorded “Total Eclipse of the Heart”?",
+    "options": [
+      "Bonnie Tyler",
+      "Adele",
+      "Madonna",
+      "Beyoncé"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-16",
+    "category": "Music",
+    "question": "Which band released “With or Without You”?",
+    "options": [
+      "U2",
+      "The Beatles",
+      "The Killers",
+      "Guns N' Roses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-17",
+    "category": "Music",
+    "question": "Which rock band released “November Rain”?",
+    "options": [
+      "Guns N' Roses",
+      "The Beatles",
+      "The Killers",
+      "Lynyrd Skynyrd"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-18",
+    "category": "Music",
+    "question": "Which group recorded “Sweet Home Alabama”?",
+    "options": [
+      "Lynyrd Skynyrd",
+      "The Beatles",
+      "The Killers",
+      "Guns N' Roses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-19",
+    "category": "Music",
+    "question": "Which band released “Yellow Submarine”?",
+    "options": [
+      "The Beatles",
+      "Guns N' Roses",
+      "Lynyrd Skynyrd",
+      "Tears for Fears"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-20",
+    "category": "Music",
+    "question": "Which band recorded “Everybody Wants to Rule the World”?",
+    "options": [
+      "Tears for Fears",
+      "Guns N' Roses",
+      "Lynyrd Skynyrd",
+      "Backstreet Boys"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-21",
+    "category": "Music",
+    "question": "Which band recorded “More Than a Feeling”?",
+    "options": [
+      "Boston",
+      "The Beatles",
+      "The Killers",
+      "Guns N' Roses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-22",
+    "category": "Music",
+    "question": "Which group released “I Want It That Way”?",
+    "options": [
+      "Backstreet Boys",
+      "The Beatles",
+      "The Killers",
+      "Guns N' Roses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-23",
+    "category": "Music",
+    "question": "Which band released “Wonderwall”?",
+    "options": [
+      "Oasis",
+      "U2",
+      "TLC",
+      "Boston"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-24",
+    "category": "Music",
+    "question": "Which group recorded “Waterfalls” in 1995?",
+    "options": [
+      "TLC",
+      "The Beatles",
+      "The Killers",
+      "Guns N' Roses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-25",
+    "category": "Music",
+    "question": "Which group recorded “Mr. Brightside”?",
+    "options": [
+      "The Killers",
+      "Guns N' Roses",
+      "Lynyrd Skynyrd",
+      "Tears for Fears"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-26",
+    "category": "Music",
+    "question": "What is the name for a group of three notes played together as a chord?",
+    "options": [
+      "Triad",
+      "Duet",
+      "Trio",
+      "Tempo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-27",
+    "category": "Music",
+    "question": "What term describes the speed of music?",
+    "options": [
+      "Tempo",
+      "Duet",
+      "Trio",
+      "Triad"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-28",
+    "category": "Music",
+    "question": "What do musicians call a gradual increase in loudness?",
+    "options": [
+      "Crescendo",
+      "Duet",
+      "Trio",
+      "Triad"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-29",
+    "category": "Music",
+    "question": "What term describes music played softly?",
+    "options": [
+      "Piano",
+      "Duet",
+      "Trio",
+      "Triad"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-30",
+    "category": "Music",
+    "question": "What term describes music played loudly?",
+    "options": [
+      "Forte",
+      "Duet",
+      "Trio",
+      "Triad"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-31",
+    "category": "Music",
+    "question": "What is the name for a composition written for two performers?",
+    "options": [
+      "Duet",
+      "Chorus",
+      "Melody",
+      "Crescendo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-32",
+    "category": "Music",
+    "question": "What is the name for a composition written for three performers?",
+    "options": [
+      "Trio",
+      "Duet",
+      "Triad",
+      "Tempo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-33",
+    "category": "Music",
+    "question": "What do musicians call a repeated section that follows verses in a pop song?",
+    "options": [
+      "Chorus",
+      "Crescendo",
+      "A cappella",
+      "Duet"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-34",
+    "category": "Music",
+    "question": "What term means playing without instrumental accompaniment?",
+    "options": [
+      "A cappella",
+      "Crescendo",
+      "Duet",
+      "Trio"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-extra-35",
+    "category": "Music",
+    "question": "What term means a song's main tune?",
+    "options": [
+      "Melody",
+      "Duet",
+      "Trio",
+      "Triad"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-1",
+    "category": "Sports",
+    "question": "Which MLB team plays home games at Yankee Stadium?",
+    "options": [
+      "New York Yankees",
+      "New Orleans Saints",
+      "Los Angeles Dodgers",
+      "St. Louis Cardinals"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-2",
+    "category": "Sports",
+    "question": "Which NBA team plays home games at TD Garden?",
+    "options": [
+      "Boston Celtics",
+      "Chicago Bears",
+      "New York Yankees",
+      "New York Rangers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-3",
+    "category": "Sports",
+    "question": "Which NFL team is associated with the black-and-silver colors and the Raider Nation?",
+    "options": [
+      "Las Vegas Raiders",
+      "New Orleans Saints",
+      "Los Angeles Dodgers",
+      "St. Louis Cardinals"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-4",
+    "category": "Sports",
+    "question": "Which NHL team plays home games at Madison Square Garden?",
+    "options": [
+      "New York Rangers",
+      "Chicago Bears",
+      "Boston Celtics",
+      "New York Yankees"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-5",
+    "category": "Sports",
+    "question": "Which NFL team is known as the Who Dat Nation's team?",
+    "options": [
+      "New Orleans Saints",
+      "New York Yankees",
+      "New York Rangers",
+      "Seattle Seahawks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-6",
+    "category": "Sports",
+    "question": "Which MLB team is associated with Dodger Stadium?",
+    "options": [
+      "Los Angeles Dodgers",
+      "St. Louis Cardinals",
+      "Golden State Warriors",
+      "Chicago Bears"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-7",
+    "category": "Sports",
+    "question": "Which NFL team calls Soldier Field its home?",
+    "options": [
+      "Chicago Bears",
+      "Boston Celtics",
+      "New York Yankees",
+      "New York Rangers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-8",
+    "category": "Sports",
+    "question": "Which NFL franchise won its first Super Bowl after the 2013 season?",
+    "options": [
+      "Seattle Seahawks",
+      "New Orleans Saints",
+      "Los Angeles Dodgers",
+      "St. Louis Cardinals"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-9",
+    "category": "Sports",
+    "question": "Which NBA team plays at the Chase Center in San Francisco?",
+    "options": [
+      "Golden State Warriors",
+      "Chicago Bears",
+      "Boston Celtics",
+      "New York Yankees"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-10",
+    "category": "Sports",
+    "question": "Which MLB team plays at Busch Stadium?",
+    "options": [
+      "St. Louis Cardinals",
+      "Chicago Bears",
+      "Boston Celtics",
+      "New York Yankees"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-11",
+    "category": "Sports",
+    "question": "Who is nicknamed the King in basketball and won his first NBA title with Miami?",
+    "options": [
+      "LeBron James",
+      "Babe Ruth",
+      "Lou Gehrig",
+      "Kobe Bryant"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-12",
+    "category": "Sports",
+    "question": "Which tennis player won the men's singles Wimbledon title eight times?",
+    "options": [
+      "Roger Federer",
+      "Kathrine Switzer",
+      "Babe Ruth",
+      "Lou Gehrig"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-13",
+    "category": "Sports",
+    "question": "Who became the first woman to run the Boston Marathon as an official entrant in 1967?",
+    "options": [
+      "Kathrine Switzer",
+      "Babe Ruth",
+      "Lou Gehrig",
+      "Kobe Bryant"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-14",
+    "category": "Sports",
+    "question": "Which baseball legend was known as the Sultan of Swat?",
+    "options": [
+      "Babe Ruth",
+      "Nadia Comăneci",
+      "Kathrine Switzer",
+      "Lou Gehrig"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-15",
+    "category": "Sports",
+    "question": "Which NBA player is nicknamed the Black Mamba?",
+    "options": [
+      "Kobe Bryant",
+      "Babe Ruth",
+      "Lou Gehrig",
+      "Jesse Owens"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-16",
+    "category": "Sports",
+    "question": "Which football player was known as Sweetness while starring for the Chicago Bears?",
+    "options": [
+      "Walter Payton",
+      "Babe Ruth",
+      "Lou Gehrig",
+      "Kobe Bryant"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-17",
+    "category": "Sports",
+    "question": "Who was the first gymnast to score a perfect 10 at the Olympics?",
+    "options": [
+      "Nadia Comăneci",
+      "Babe Ruth",
+      "Lou Gehrig",
+      "Kobe Bryant"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-18",
+    "category": "Sports",
+    "question": "Which golfer was nicknamed The Golden Bear?",
+    "options": [
+      "Jack Nicklaus",
+      "Babe Ruth",
+      "Lou Gehrig",
+      "Kobe Bryant"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-19",
+    "category": "Sports",
+    "question": "Which American sprinter won four gold medals at the 1936 Berlin Olympics?",
+    "options": [
+      "Jesse Owens",
+      "LeBron James",
+      "Roger Federer",
+      "Walter Payton"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-20",
+    "category": "Sports",
+    "question": "Which baseball player was known as the Iron Horse for the New York Yankees?",
+    "options": [
+      "Lou Gehrig",
+      "Kobe Bryant",
+      "Jesse Owens",
+      "LeBron James"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-21",
+    "category": "Sports",
+    "question": "In baseball, what do you call hitting a home run with the bases loaded?",
+    "options": [
+      "Grand slam",
+      "Ball",
+      "Deuce",
+      "Spare"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-22",
+    "category": "Sports",
+    "question": "In basketball, what is a three-point shot made from beyond the arc called?",
+    "options": [
+      "Three-pointer",
+      "Penalty kick",
+      "Interception",
+      "Ball"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-23",
+    "category": "Sports",
+    "question": "In soccer, what is a shot from the penalty mark called?",
+    "options": [
+      "Penalty kick",
+      "Three-pointer",
+      "Ball",
+      "Deuce"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-24",
+    "category": "Sports",
+    "question": "In tennis, what do you call a tied score of 40-40?",
+    "options": [
+      "Deuce",
+      "Ball",
+      "Spare",
+      "Bogey"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-25",
+    "category": "Sports",
+    "question": "In American football, what is it called when a defensive player catches a pass?",
+    "options": [
+      "Interception",
+      "Throw-in",
+      "Hat trick",
+      "Grand slam"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-26",
+    "category": "Sports",
+    "question": "In hockey, what is it called when a player scores three goals in a game?",
+    "options": [
+      "Hat trick",
+      "Three-pointer",
+      "Ball",
+      "Deuce"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-27",
+    "category": "Sports",
+    "question": "In baseball, what is a pitch outside the strike zone not swung at called?",
+    "options": [
+      "Ball",
+      "Penalty kick",
+      "Interception",
+      "Three-pointer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-28",
+    "category": "Sports",
+    "question": "In bowling, what do you call knocking down all ten pins using two balls in a frame?",
+    "options": [
+      "Spare",
+      "Ball",
+      "Deuce",
+      "Bogey"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-29",
+    "category": "Sports",
+    "question": "In golf, what is a score of one over par on a hole?",
+    "options": [
+      "Bogey",
+      "Ball",
+      "Deuce",
+      "Spare"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-extra-30",
+    "category": "Sports",
+    "question": "In soccer, what is the restart called when the ball crosses the touchline?",
+    "options": [
+      "Throw-in",
+      "Penalty kick",
+      "Interception",
+      "Three-pointer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-1",
+    "category": "Geography",
+    "question": "What is the capital of Texas?",
+    "options": [
+      "Austin",
+      "Salem",
+      "Albany",
+      "Denver"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-2",
+    "category": "Geography",
+    "question": "What is the capital of Nebraska?",
+    "options": [
+      "Lincoln",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-3",
+    "category": "Geography",
+    "question": "What is the capital of California?",
+    "options": [
+      "Sacramento",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-4",
+    "category": "Geography",
+    "question": "What is the capital of Florida?",
+    "options": [
+      "Tallahassee",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-5",
+    "category": "Geography",
+    "question": "What is the capital of New York State?",
+    "options": [
+      "Albany",
+      "Salem",
+      "Austin",
+      "Denver"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-6",
+    "category": "Geography",
+    "question": "What is the capital of Arizona?",
+    "options": [
+      "Phoenix",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-7",
+    "category": "Geography",
+    "question": "What is the capital of Colorado?",
+    "options": [
+      "Denver",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-8",
+    "category": "Geography",
+    "question": "What is the capital of Georgia?",
+    "options": [
+      "Atlanta",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-9",
+    "category": "Geography",
+    "question": "What is the capital of Washington State?",
+    "options": [
+      "Olympia",
+      "Tallahassee",
+      "Carson City",
+      "Salem"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-10",
+    "category": "Geography",
+    "question": "What is the capital of Oregon?",
+    "options": [
+      "Salem",
+      "Austin",
+      "Albany",
+      "Denver"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-11",
+    "category": "Geography",
+    "question": "What is the capital of Iowa?",
+    "options": [
+      "Des Moines",
+      "Austin",
+      "Albany",
+      "Denver"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-12",
+    "category": "Geography",
+    "question": "What is the capital of Kansas?",
+    "options": [
+      "Topeka",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-13",
+    "category": "Geography",
+    "question": "What is the capital of Hawaii?",
+    "options": [
+      "Honolulu",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-14",
+    "category": "Geography",
+    "question": "What is the capital of Nevada?",
+    "options": [
+      "Carson City",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-15",
+    "category": "Geography",
+    "question": "What is the capital of Tennessee?",
+    "options": [
+      "Nashville",
+      "Salem",
+      "Austin",
+      "Albany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-16",
+    "category": "Geography",
+    "question": "In which city would you find the Eiffel Tower?",
+    "options": [
+      "Paris",
+      "Dubai",
+      "Athens",
+      "Mérida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-17",
+    "category": "Geography",
+    "question": "In which city is the Colosseum located?",
+    "options": [
+      "Rome",
+      "San Francisco",
+      "Rio de Janeiro",
+      "Pisa"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-18",
+    "category": "Geography",
+    "question": "In which city would you find the Space Needle?",
+    "options": [
+      "Seattle",
+      "Paris",
+      "Dubai",
+      "Athens"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-19",
+    "category": "Geography",
+    "question": "In which city would you find the Gateway Arch?",
+    "options": [
+      "St. Louis",
+      "Paris",
+      "Dubai",
+      "Athens"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-20",
+    "category": "Geography",
+    "question": "In which city is the Acropolis located?",
+    "options": [
+      "Athens",
+      "San Francisco",
+      "Rio de Janeiro",
+      "Rome"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-21",
+    "category": "Geography",
+    "question": "Near which city is the ancient site of Chichén Itzá located?",
+    "options": [
+      "Mérida",
+      "St. Louis",
+      "Barcelona",
+      "Versailles"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-22",
+    "category": "Geography",
+    "question": "In which city is the Sydney Opera House located?",
+    "options": [
+      "Sydney",
+      "Rome",
+      "Pisa",
+      "Paris"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-23",
+    "category": "Geography",
+    "question": "In which city is the iconic Christ the Redeemer statue located?",
+    "options": [
+      "Rio de Janeiro",
+      "Paris",
+      "Dubai",
+      "Athens"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-24",
+    "category": "Geography",
+    "question": "In which city is the Burj Khalifa located?",
+    "options": [
+      "Dubai",
+      "St. Louis",
+      "Barcelona",
+      "Versailles"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-25",
+    "category": "Geography",
+    "question": "In which city is the Golden Gate Bridge located?",
+    "options": [
+      "San Francisco",
+      "Rome",
+      "Pisa",
+      "Paris"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-26",
+    "category": "Geography",
+    "question": "In which city is the Leaning Tower located?",
+    "options": [
+      "Pisa",
+      "St. Louis",
+      "Barcelona",
+      "Versailles"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-27",
+    "category": "Geography",
+    "question": "In which city is the Brandenburg Gate located?",
+    "options": [
+      "Berlin",
+      "Paris",
+      "Dubai",
+      "Athens"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-28",
+    "category": "Geography",
+    "question": "In which city is the Palace of Versailles located?",
+    "options": [
+      "Versailles",
+      "Rome",
+      "Pisa",
+      "Paris"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-29",
+    "category": "Geography",
+    "question": "In which city is the CN Tower located?",
+    "options": [
+      "Toronto",
+      "San Francisco",
+      "Rio de Janeiro",
+      "Rome"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-extra-30",
+    "category": "Geography",
+    "question": "In which city is the Sagrada Família located?",
+    "options": [
+      "Barcelona",
+      "Athens",
+      "Mérida",
+      "Sydney"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-1",
+    "category": "Science & Nature",
+    "question": "Which organ pumps blood throughout the human body?",
+    "options": [
+      "Heart",
+      "Lung",
+      "Skin",
+      "Iris"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-2",
+    "category": "Science & Nature",
+    "question": "Which organ is primarily responsible for filtering blood and producing urine?",
+    "options": [
+      "Kidney",
+      "Pancreas",
+      "Gallbladder",
+      "Lung"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-3",
+    "category": "Science & Nature",
+    "question": "Which organ produces insulin?",
+    "options": [
+      "Pancreas",
+      "Heart",
+      "Brain",
+      "Liver"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-4",
+    "category": "Science & Nature",
+    "question": "Which organ is responsible for exchanging oxygen and carbon dioxide with the blood?",
+    "options": [
+      "Lung",
+      "Skin",
+      "Iris",
+      "Heart"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-5",
+    "category": "Science & Nature",
+    "question": "Which organ stores bile produced by the liver?",
+    "options": [
+      "Gallbladder",
+      "Heart",
+      "Brain",
+      "Liver"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-6",
+    "category": "Science & Nature",
+    "question": "Which organ is the body's largest external organ?",
+    "options": [
+      "Skin",
+      "Lung",
+      "Iris",
+      "Heart"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-7",
+    "category": "Science & Nature",
+    "question": "Which organ is the control center of the nervous system?",
+    "options": [
+      "Brain",
+      "Lung",
+      "Skin",
+      "Iris"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-8",
+    "category": "Science & Nature",
+    "question": "Which organ processes nutrients and produces bile?",
+    "options": [
+      "Liver",
+      "Lung",
+      "Skin",
+      "Iris"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-9",
+    "category": "Science & Nature",
+    "question": "Which part of the eye adjusts the amount of light entering through the pupil?",
+    "options": [
+      "Iris",
+      "Pancreas",
+      "Gallbladder",
+      "Lung"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-10",
+    "category": "Science & Nature",
+    "question": "Which structure protects the brain and forms the bony part of the head?",
+    "options": [
+      "Skull",
+      "Lung",
+      "Skin",
+      "Iris"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-11",
+    "category": "Science & Nature",
+    "question": "What force pulls objects toward Earth?",
+    "options": [
+      "Gravity",
+      "Photosynthesis",
+      "Atom",
+      "Elastic potential energy"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-12",
+    "category": "Science & Nature",
+    "question": "What process allows plants to use sunlight to make sugars?",
+    "options": [
+      "Photosynthesis",
+      "Dispersion",
+      "Seismology",
+      "Evaporation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-13",
+    "category": "Science & Nature",
+    "question": "What type of energy is stored in a stretched rubber band?",
+    "options": [
+      "Elastic potential energy",
+      "Evaporation",
+      "Sublimation",
+      "Condensation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-14",
+    "category": "Science & Nature",
+    "question": "What is the change from liquid water to water vapor called?",
+    "options": [
+      "Evaporation",
+      "Dispersion",
+      "Seismology",
+      "Sublimation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-15",
+    "category": "Science & Nature",
+    "question": "What is the change from water vapor to liquid called?",
+    "options": [
+      "Condensation",
+      "Atom",
+      "Gravity",
+      "Elastic potential energy"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-16",
+    "category": "Science & Nature",
+    "question": "What process changes a solid directly into a gas?",
+    "options": [
+      "Sublimation",
+      "Atom",
+      "Gravity",
+      "Elastic potential energy"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-17",
+    "category": "Science & Nature",
+    "question": "What is the splitting of white light into colors called?",
+    "options": [
+      "Dispersion",
+      "Condensation",
+      "Igneous rock",
+      "Photosynthesis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-18",
+    "category": "Science & Nature",
+    "question": "What is the smallest unit of a chemical element that retains its identity?",
+    "options": [
+      "Atom",
+      "Evaporation",
+      "Sublimation",
+      "Condensation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-19",
+    "category": "Science & Nature",
+    "question": "What type of rock forms from cooled magma or lava?",
+    "options": [
+      "Igneous rock",
+      "Atom",
+      "Gravity",
+      "Elastic potential energy"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-20",
+    "category": "Science & Nature",
+    "question": "What is the study of earthquakes called?",
+    "options": [
+      "Seismology",
+      "Evaporation",
+      "Sublimation",
+      "Condensation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-21",
+    "category": "Science & Nature",
+    "question": "Which bird cannot fly and is native to Antarctica?",
+    "options": [
+      "Penguin",
+      "Emu",
+      "Beaver",
+      "Ostrich"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-22",
+    "category": "Science & Nature",
+    "question": "Which mammal lays eggs and has a duck-like bill?",
+    "options": [
+      "Platypus",
+      "Emu",
+      "Beaver",
+      "Penguin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-23",
+    "category": "Science & Nature",
+    "question": "Which animal is famous for building dams in rivers?",
+    "options": [
+      "Beaver",
+      "Emu",
+      "Penguin",
+      "Ostrich"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-24",
+    "category": "Science & Nature",
+    "question": "Which insect produces honey in a colony?",
+    "options": [
+      "Honeybee",
+      "Giant panda",
+      "Emu",
+      "Beaver"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-25",
+    "category": "Science & Nature",
+    "question": "Which large flightless bird is native to Australia?",
+    "options": [
+      "Emu",
+      "Beaver",
+      "Penguin",
+      "Ostrich"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-26",
+    "category": "Science & Nature",
+    "question": "Which large flightless bird is native to Africa?",
+    "options": [
+      "Ostrich",
+      "Emu",
+      "Beaver",
+      "Penguin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-27",
+    "category": "Science & Nature",
+    "question": "Which mammal is known for its black-and-white coloring and bamboo diet?",
+    "options": [
+      "Giant panda",
+      "Emu",
+      "Beaver",
+      "Penguin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-28",
+    "category": "Science & Nature",
+    "question": "Which animal has a pouch and moves by hopping on powerful back legs?",
+    "options": [
+      "Kangaroo",
+      "Emu",
+      "Beaver",
+      "Penguin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-29",
+    "category": "Science & Nature",
+    "question": "Which sea creature has five arms and moves with tube feet?",
+    "options": [
+      "Sea star",
+      "Giant panda",
+      "Emu",
+      "Beaver"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-extra-30",
+    "category": "Science & Nature",
+    "question": "Which aquatic mammal uses echolocation and is often seen leaping from the sea?",
+    "options": [
+      "Dolphin",
+      "Penguin",
+      "Ostrich",
+      "Platypus"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-1",
+    "category": "Bible",
+    "question": "Which judge of Israel made a vow and whose daughter came out to greet him?",
+    "options": [
+      "Jephthah",
+      "Nebuchadnezzar",
+      "Luke",
+      "Aaron"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-2",
+    "category": "Bible",
+    "question": "Who interpreted Pharaoh's dreams of seven years of plenty and seven years of famine?",
+    "options": [
+      "Joseph",
+      "Luke",
+      "Aaron",
+      "Lydia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-3",
+    "category": "Bible",
+    "question": "Who was the first high priest of Israel, brother of Moses?",
+    "options": [
+      "Aaron",
+      "Nebuchadnezzar",
+      "Luke",
+      "Lydia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-4",
+    "category": "Bible",
+    "question": "Who is described as a woman judge and prophet in the Book of Judges?",
+    "options": [
+      "Deborah",
+      "Luke",
+      "Aaron",
+      "Lydia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-5",
+    "category": "Bible",
+    "question": "Who asked Jesus whether he could be born again after growing old?",
+    "options": [
+      "Nicodemus",
+      "Luke",
+      "Aaron",
+      "Lydia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-6",
+    "category": "Bible",
+    "question": "Which woman sold purple cloth and welcomed Paul in Philippi?",
+    "options": [
+      "Lydia",
+      "Jephthah",
+      "Nicodemus",
+      "Nebuchadnezzar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-7",
+    "category": "Bible",
+    "question": "Who said “Here I am. Send me!” in a prophetic vision?",
+    "options": [
+      "Isaiah",
+      "Luke",
+      "Aaron",
+      "Lydia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-8",
+    "category": "Bible",
+    "question": "Who was the Babylonian king associated with a fiery furnace in Daniel 3?",
+    "options": [
+      "Nebuchadnezzar",
+      "Luke",
+      "Aaron",
+      "Lydia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-9",
+    "category": "Bible",
+    "question": "Who was the first Christian martyr in Acts 7?",
+    "options": [
+      "Stephen",
+      "Joseph",
+      "Isaiah",
+      "Deborah"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-10",
+    "category": "Bible",
+    "question": "Who was Paul's coworker and wrote one of the Gospels?",
+    "options": [
+      "Luke",
+      "Aaron",
+      "Lydia",
+      "Joseph"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-11",
+    "category": "Bible",
+    "question": "Which New Testament letter is addressed to believers in Rome?",
+    "options": [
+      "Romans",
+      "Matthew",
+      "Nehemiah",
+      "Ecclesiastes"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-12",
+    "category": "Bible",
+    "question": "Which Old Testament book has a prominent refrain “For everything there is a season”?",
+    "options": [
+      "Ecclesiastes",
+      "Acts",
+      "Romans",
+      "Matthew"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-13",
+    "category": "Bible",
+    "question": "Which New Testament book begins with a genealogy of Jesus?",
+    "options": [
+      "Matthew",
+      "Ecclesiastes",
+      "Acts",
+      "Romans"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-14",
+    "category": "Bible",
+    "question": "Which Old Testament book recounts the rebuilding of Jerusalem's walls?",
+    "options": [
+      "Nehemiah",
+      "Acts",
+      "Romans",
+      "Matthew"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-extra-15",
+    "category": "Bible",
+    "question": "Which New Testament book is addressed to a man named Theophilus and recounts the apostles' work?",
+    "options": [
+      "Acts",
+      "Romans",
+      "Matthew",
+      "Nehemiah"
     ],
     "correct": 0
   }
