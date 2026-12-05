@@ -1394,7 +1394,7 @@
   {
     "id": "people-pop-culture-1",
     "category": "People & Pop Culture",
-    "question": "Who famously said “That's one small step for man” during the Apollo 11 Moon landing?",
+    "question": "Who was the first person to step onto the Moon during Apollo 11?",
     "options": [
       "Neil Armstrong",
       "Oprah Winfrey",
@@ -3974,7 +3974,7 @@
   {
     "id": "movies-television-extra-7",
     "category": "Movies & Television",
-    "question": "Which film features a time-traveling police cyborg played by Arnold Schwarzenegger?",
+    "question": "Which 1984 film features a cyborg assassin played by Arnold Schwarzenegger?",
     "options": [
       "The Terminator",
       "Raiders of the Lost Ark",
@@ -3986,7 +3986,7 @@
   {
     "id": "movies-television-extra-8",
     "category": "Movies & Television",
-    "question": "Which film follows a journalist investigating the Watergate scandal, based on Woodward and Bernstein?",
+    "question": "Which film follows journalists Bob Woodward and Carl Bernstein investigating Watergate?",
     "options": [
       "All the President's Men",
       "The Little Mermaid",
@@ -5342,12 +5342,12 @@
   {
     "id": "geography-extra-21",
     "category": "Geography",
-    "question": "Near which city is the ancient site of Chichén Itzá located?",
+    "question": "In which city is the famous Tower Bridge located?",
     "options": [
-      "Mérida",
-      "St. Louis",
-      "Barcelona",
-      "Versailles"
+      "London",
+      "Paris",
+      "Rome",
+      "Berlin"
     ],
     "correct": 0
   },
