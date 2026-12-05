@@ -1,0 +1,3902 @@
+[
+  {
+    "id": "movies-television-1",
+    "category": "Movies & Television",
+    "question": "In which movie does a volleyball become a companion named Wilson?",
+    "options": [
+      "Cast Away",
+      "Sister Act",
+      "Shrek",
+      "Back to the Future"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-2",
+    "category": "Movies & Television",
+    "question": "Which film features a theme park with genetically engineered dinosaurs?",
+    "options": [
+      "Jurassic Park",
+      "A Christmas Story",
+      "Cast Away",
+      "The Wedding Singer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-3",
+    "category": "Movies & Television",
+    "question": "Which movie follows a boy accidentally sent back to 1955 in a DeLorean?",
+    "options": [
+      "Back to the Future",
+      "A Christmas Story",
+      "Cast Away",
+      "The Wedding Singer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-4",
+    "category": "Movies & Television",
+    "question": "Which 1993 film features a boy left at home while his family travels to Florida?",
+    "options": [
+      "Home Alone 2: Lost in New York",
+      "The Wizard of Oz",
+      "Rocky",
+      "Back to the Future"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-5",
+    "category": "Movies & Television",
+    "question": "Which movie features the song “My Heart Will Go On”?",
+    "options": [
+      "Titanic",
+      "Back to the Future",
+      "Toy Story",
+      "Rocky"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-6",
+    "category": "Movies & Television",
+    "question": "Which movie features a boxer named Rocky Balboa?",
+    "options": [
+      "Rocky",
+      "Frozen",
+      "Ghostbusters",
+      "The Wizard of Oz"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-7",
+    "category": "Movies & Television",
+    "question": "Which animated film features the song “Let It Go”?",
+    "options": [
+      "Frozen",
+      "The Breakfast Club",
+      "Home Alone 2: Lost in New York",
+      "Shrek"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-8",
+    "category": "Movies & Television",
+    "question": "In which movie does a young lion named Simba become king?",
+    "options": [
+      "The Lion King",
+      "Willy Wonka & the Chocolate Factory",
+      "The Breakfast Club",
+      "Forrest Gump"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-9",
+    "category": "Movies & Television",
+    "question": "Which film follows a green ogre who rescues Princess Fiona?",
+    "options": [
+      "Shrek",
+      "The Wedding Singer",
+      "Home Alone 2: Lost in New York",
+      "Cast Away"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-10",
+    "category": "Movies & Television",
+    "question": "Which film features a young wizard attending Hogwarts?",
+    "options": [
+      "Harry Potter and the Sorcerer's Stone",
+      "Shrek",
+      "Frozen",
+      "The Wizard of Oz"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-11",
+    "category": "Movies & Television",
+    "question": "Which Pixar film features a cowboy toy named Woody?",
+    "options": [
+      "Toy Story",
+      "Jaws",
+      "Willy Wonka & the Chocolate Factory",
+      "The Lion King"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-12",
+    "category": "Movies & Television",
+    "question": "Which movie is set largely in a New York City firehouse with paranormal investigators?",
+    "options": [
+      "Ghostbusters",
+      "Rocky",
+      "Home Alone 2: Lost in New York",
+      "Harry Potter and the Sorcerer's Stone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-13",
+    "category": "Movies & Television",
+    "question": "Which film stars a killer shark terrorizing Amity Island?",
+    "options": [
+      "Jaws",
+      "The Lion King",
+      "Willy Wonka & the Chocolate Factory",
+      "Titanic"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-14",
+    "category": "Movies & Television",
+    "question": "Which movie follows Dorothy on a journey down the Yellow Brick Road?",
+    "options": [
+      "The Wizard of Oz",
+      "Shrek",
+      "The Wedding Singer",
+      "Willy Wonka & the Chocolate Factory"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-15",
+    "category": "Movies & Television",
+    "question": "Which film features a chocolate factory tour led by Willy Wonka in 1971?",
+    "options": [
+      "Willy Wonka & the Chocolate Factory",
+      "Shrek",
+      "Titanic",
+      "Back to the Future"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-16",
+    "category": "Movies & Television",
+    "question": "Which 1985 movie features a group of teens in Saturday detention?",
+    "options": [
+      "The Breakfast Club",
+      "Titanic",
+      "Back to the Future",
+      "A Christmas Story"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-17",
+    "category": "Movies & Television",
+    "question": "Which movie features a wedding singer named Robbie Hart?",
+    "options": [
+      "The Wedding Singer",
+      "Titanic",
+      "The Breakfast Club",
+      "Ghostbusters"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-18",
+    "category": "Movies & Television",
+    "question": "Which film follows four women in a New York City singing group led by Deloris Van Cartier?",
+    "options": [
+      "Sister Act",
+      "The Wizard of Oz",
+      "Harry Potter and the Sorcerer's Stone",
+      "Titanic"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-19",
+    "category": "Movies & Television",
+    "question": "Which 1994 film follows a man recounting his life while sitting on a bench?",
+    "options": [
+      "Forrest Gump",
+      "The Wizard of Oz",
+      "Jurassic Park",
+      "Titanic"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-20",
+    "category": "Movies & Television",
+    "question": "Which Christmas film features a boy named Ralphie who wants a Red Ryder BB gun?",
+    "options": [
+      "A Christmas Story",
+      "The Lion King",
+      "The Wizard of Oz",
+      "Shrek"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-21",
+    "category": "Movies & Television",
+    "question": "What sitcom features the coffee shop Central Perk?",
+    "options": [
+      "Friends",
+      "Jeopardy!",
+      "The Big Bang Theory",
+      "Survivor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-22",
+    "category": "Movies & Television",
+    "question": "Which sitcom is set in the fictional town of Mayberry?",
+    "options": [
+      "The Andy Griffith Show",
+      "Breaking Bad",
+      "The Big Bang Theory",
+      "Cheers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-23",
+    "category": "Movies & Television",
+    "question": "What series follows a chemistry teacher named Walter White?",
+    "options": [
+      "Breaking Bad",
+      "The Office",
+      "The Simpsons",
+      "Jeopardy!"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-24",
+    "category": "Movies & Television",
+    "question": "Which television comedy features a paper company called Dunder Mifflin?",
+    "options": [
+      "The Office",
+      "Friends",
+      "Wheel of Fortune",
+      "The Andy Griffith Show"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-25",
+    "category": "Movies & Television",
+    "question": "Which sitcom includes a bar named Cheers?",
+    "options": [
+      "Cheers",
+      "The Big Bang Theory",
+      "The Office",
+      "Breaking Bad"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-26",
+    "category": "Movies & Television",
+    "question": "What show features contestants spinning a giant wheel and solving word puzzles?",
+    "options": [
+      "Wheel of Fortune",
+      "The Office",
+      "The Big Bang Theory",
+      "Friends"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-27",
+    "category": "Movies & Television",
+    "question": "Which sitcom features a family living at 742 Evergreen Terrace?",
+    "options": [
+      "The Simpsons",
+      "Breaking Bad",
+      "The Andy Griffith Show",
+      "Jeopardy!"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-28",
+    "category": "Movies & Television",
+    "question": "Which game show asks contestants to give answers in the form of a question?",
+    "options": [
+      "Jeopardy!",
+      "The Andy Griffith Show",
+      "Survivor",
+      "Wheel of Fortune"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-29",
+    "category": "Movies & Television",
+    "question": "Which reality competition sends contestants to a tribal council to vote someone out?",
+    "options": [
+      "Survivor",
+      "The Office",
+      "Friends",
+      "Breaking Bad"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "movies-television-30",
+    "category": "Movies & Television",
+    "question": "Which sitcom features Sheldon Cooper and Leonard Hofstadter as roommates?",
+    "options": [
+      "The Big Bang Theory",
+      "Breaking Bad",
+      "Wheel of Fortune",
+      "Survivor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-1",
+    "category": "Music",
+    "question": "Who sang “Jolene” on its original hit recording?",
+    "options": [
+      "Dolly Parton",
+      "Adele",
+      "Prince",
+      "Olivia Rodrigo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-2",
+    "category": "Music",
+    "question": "Who recorded “Billie Jean”?",
+    "options": [
+      "Michael Jackson",
+      "Madonna",
+      "Aretha Franklin",
+      "Prince"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-3",
+    "category": "Music",
+    "question": "Who had a hit with “Shake It Off” in 2014?",
+    "options": [
+      "Taylor Swift",
+      "Bruno Mars",
+      "John Denver",
+      "Shania Twain"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-4",
+    "category": "Music",
+    "question": "Who sang “Respect” on the famous 1967 hit recording?",
+    "options": [
+      "Aretha Franklin",
+      "Adele",
+      "John Denver",
+      "Whitney Houston"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-5",
+    "category": "Music",
+    "question": "Who sang “Friends in Low Places”?",
+    "options": [
+      "Garth Brooks",
+      "Beyoncé",
+      "Taylor Swift",
+      "Adele"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-6",
+    "category": "Music",
+    "question": "Who sang “Purple Rain”?",
+    "options": [
+      "Prince",
+      "Michael Jackson",
+      "Taylor Swift",
+      "Whitney Houston"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-7",
+    "category": "Music",
+    "question": "Who recorded “Ring of Fire” as a major 1963 hit?",
+    "options": [
+      "Johnny Cash",
+      "Dolly Parton",
+      "Prince",
+      "Olivia Rodrigo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-8",
+    "category": "Music",
+    "question": "Who sang “Rolling in the Deep”?",
+    "options": [
+      "Adele",
+      "Beyoncé",
+      "Aretha Franklin",
+      "Whitney Houston"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-9",
+    "category": "Music",
+    "question": "Who recorded “I Will Always Love You” for the film The Bodyguard?",
+    "options": [
+      "Whitney Houston",
+      "Dolly Parton",
+      "Johnny Cash",
+      "Carrie Underwood"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-10",
+    "category": "Music",
+    "question": "Who released “Single Ladies (Put a Ring on It)”?",
+    "options": [
+      "Beyoncé",
+      "Dolly Parton",
+      "Prince",
+      "Olivia Rodrigo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-11",
+    "category": "Music",
+    "question": "Who recorded “Hound Dog” as a major 1956 hit?",
+    "options": [
+      "Elvis Presley",
+      "Taylor Swift",
+      "Dolly Parton",
+      "Michael Jackson"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-12",
+    "category": "Music",
+    "question": "Who sang “Material Girl”?",
+    "options": [
+      "Madonna",
+      "Adele",
+      "Harry Styles",
+      "Johnny Cash"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-13",
+    "category": "Music",
+    "question": "Who had a hit with “Take Me Home, Country Roads”?",
+    "options": [
+      "John Denver",
+      "Carrie Underwood",
+      "Garth Brooks",
+      "Elvis Presley"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-14",
+    "category": "Music",
+    "question": "Who sang “Watermelon Sugar”?",
+    "options": [
+      "Harry Styles",
+      "Shania Twain",
+      "Taylor Swift",
+      "Olivia Rodrigo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-15",
+    "category": "Music",
+    "question": "Who sang “You're Still the One”?",
+    "options": [
+      "Shania Twain",
+      "Bruno Mars",
+      "Whitney Houston",
+      "Prince"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-16",
+    "category": "Music",
+    "question": "Who recorded “Good 4 U”?",
+    "options": [
+      "Olivia Rodrigo",
+      "Carrie Underwood",
+      "Garth Brooks",
+      "Johnny Cash"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-17",
+    "category": "Music",
+    "question": "Who had a hit with “Before He Cheats”?",
+    "options": [
+      "Carrie Underwood",
+      "Dolly Parton",
+      "Madonna",
+      "Taylor Swift"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-18",
+    "category": "Music",
+    "question": "Who sang “Uptown Funk” with producer Mark Ronson?",
+    "options": [
+      "Bruno Mars",
+      "Carrie Underwood",
+      "Garth Brooks",
+      "Elvis Presley"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-19",
+    "category": "Music",
+    "question": "Which band recorded “Don't Stop Believin'”?",
+    "options": [
+      "Journey",
+      "ABBA",
+      "Guns N' Roses",
+      "Toto"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-20",
+    "category": "Music",
+    "question": "Which group recorded “Bohemian Rhapsody”?",
+    "options": [
+      "Queen",
+      "Bon Jovi",
+      "ABBA",
+      "Eagles"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-21",
+    "category": "Music",
+    "question": "Which British band released “Hey Jude”?",
+    "options": [
+      "The Beatles",
+      "Nirvana",
+      "Queen",
+      "Bee Gees"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-22",
+    "category": "Music",
+    "question": "Which rock band recorded “Hotel California”?",
+    "options": [
+      "Eagles",
+      "Fleetwood Mac",
+      "Journey",
+      "Queen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-23",
+    "category": "Music",
+    "question": "Which band released “Smells Like Teen Spirit”?",
+    "options": [
+      "Nirvana",
+      "Queen",
+      "Eagles",
+      "ABBA"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-24",
+    "category": "Music",
+    "question": "Which band recorded “Sweet Child o' Mine”?",
+    "options": [
+      "Guns N' Roses",
+      "Bon Jovi",
+      "Nirvana",
+      "Coldplay"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-25",
+    "category": "Music",
+    "question": "Which group sang “Dancing Queen”?",
+    "options": [
+      "ABBA",
+      "Toto",
+      "The Beatles",
+      "Queen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-26",
+    "category": "Music",
+    "question": "Which band recorded “Livin' on a Prayer”?",
+    "options": [
+      "Bon Jovi",
+      "ABBA",
+      "Eagles",
+      "Queen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-27",
+    "category": "Music",
+    "question": "Which band released “Viva la Vida”?",
+    "options": [
+      "Coldplay",
+      "Bee Gees",
+      "Journey",
+      "Guns N' Roses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-28",
+    "category": "Music",
+    "question": "Which band is known for the hit “Africa”?",
+    "options": [
+      "Toto",
+      "Bon Jovi",
+      "ABBA",
+      "Eagles"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-29",
+    "category": "Music",
+    "question": "Which band recorded “Dreams” for the album Rumours?",
+    "options": [
+      "Fleetwood Mac",
+      "Journey",
+      "Nirvana",
+      "Coldplay"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "music-30",
+    "category": "Music",
+    "question": "Which group recorded “Stayin' Alive”?",
+    "options": [
+      "Bee Gees",
+      "Toto",
+      "Nirvana",
+      "Eagles"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-1",
+    "category": "Sports",
+    "question": "Which NFL team completed the only perfect season including a Super Bowl win in 1972?",
+    "options": [
+      "Miami Dolphins",
+      "Boston Red Sox",
+      "Green Bay Packers",
+      "Dallas Cowboys"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-2",
+    "category": "Sports",
+    "question": "Which NFL team plays home games at Lambeau Field?",
+    "options": [
+      "Green Bay Packers",
+      "Vegas Golden Knights",
+      "Pittsburgh Steelers",
+      "New York Knicks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-3",
+    "category": "Sports",
+    "question": "Which NFL team is nicknamed America's Team?",
+    "options": [
+      "Dallas Cowboys",
+      "Miami Dolphins",
+      "Boston Red Sox",
+      "New York Knicks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-4",
+    "category": "Sports",
+    "question": "Which NBA team plays home games at Madison Square Garden?",
+    "options": [
+      "New York Knicks",
+      "Kansas City Chiefs",
+      "Vegas Golden Knights",
+      "Dallas Cowboys"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-5",
+    "category": "Sports",
+    "question": "Which NBA team is famously associated with Michael Jordan's six championships?",
+    "options": [
+      "Chicago Bulls",
+      "Dallas Cowboys",
+      "Green Bay Packers",
+      "Kansas City Chiefs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-6",
+    "category": "Sports",
+    "question": "Which MLB team plays at Fenway Park?",
+    "options": [
+      "Boston Red Sox",
+      "Kansas City Chiefs",
+      "Pittsburgh Steelers",
+      "Chicago Bulls"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-7",
+    "category": "Sports",
+    "question": "Which baseball team plays home games at Wrigley Field?",
+    "options": [
+      "Chicago Cubs",
+      "Miami Dolphins",
+      "Boston Red Sox",
+      "Pittsburgh Steelers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-8",
+    "category": "Sports",
+    "question": "Which NHL team is based in Las Vegas?",
+    "options": [
+      "Vegas Golden Knights",
+      "Dallas Cowboys",
+      "Boston Red Sox",
+      "Pittsburgh Steelers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-9",
+    "category": "Sports",
+    "question": "Which NFL team plays at Arrowhead Stadium?",
+    "options": [
+      "Kansas City Chiefs",
+      "Miami Dolphins",
+      "Green Bay Packers",
+      "New York Knicks"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-10",
+    "category": "Sports",
+    "question": "Which NFL team is known for the Steel Curtain defense of the 1970s?",
+    "options": [
+      "Pittsburgh Steelers",
+      "New York Knicks",
+      "Vegas Golden Knights",
+      "Miami Dolphins"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-11",
+    "category": "Sports",
+    "question": "Who won eight Olympic gold medals in swimming at Beijing 2008?",
+    "options": [
+      "Michael Phelps",
+      "Tom Brady",
+      "Michael Jordan",
+      "Wayne Gretzky"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-12",
+    "category": "Sports",
+    "question": "Who is known as the fastest man in history for his 100-meter world record?",
+    "options": [
+      "Usain Bolt",
+      "Michael Phelps",
+      "Wayne Gretzky",
+      "Serena Williams"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-13",
+    "category": "Sports",
+    "question": "Which basketball player was nicknamed Air Jordan?",
+    "options": [
+      "Michael Jordan",
+      "Hank Aaron",
+      "Usain Bolt",
+      "Tiger Woods"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-14",
+    "category": "Sports",
+    "question": "Which golfer is known for winning the 1997 Masters by 12 strokes?",
+    "options": [
+      "Tiger Woods",
+      "Tom Brady",
+      "Usain Bolt",
+      "Michael Jordan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-15",
+    "category": "Sports",
+    "question": "Which tennis player has won 23 Grand Slam singles titles in the Open Era?",
+    "options": [
+      "Serena Williams",
+      "Usain Bolt",
+      "Simone Biles",
+      "Tom Brady"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-16",
+    "category": "Sports",
+    "question": "Which boxer was nicknamed The Greatest?",
+    "options": [
+      "Muhammad Ali",
+      "Tiger Woods",
+      "Wayne Gretzky",
+      "Michael Jordan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-17",
+    "category": "Sports",
+    "question": "Which gymnast won four gold medals at the 2016 Rio Olympics?",
+    "options": [
+      "Simone Biles",
+      "Serena Williams",
+      "Tiger Woods",
+      "Wayne Gretzky"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-18",
+    "category": "Sports",
+    "question": "Which baseball player broke Babe Ruth's career home run record in 1974?",
+    "options": [
+      "Hank Aaron",
+      "Tom Brady",
+      "Simone Biles",
+      "Muhammad Ali"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-19",
+    "category": "Sports",
+    "question": "Which quarterback won seven Super Bowl championships?",
+    "options": [
+      "Tom Brady",
+      "Michael Jordan",
+      "Hank Aaron",
+      "Serena Williams"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-20",
+    "category": "Sports",
+    "question": "Which hockey legend is nicknamed The Great One?",
+    "options": [
+      "Wayne Gretzky",
+      "Tiger Woods",
+      "Muhammad Ali",
+      "Michael Jordan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-21",
+    "category": "Sports",
+    "question": "In baseball, what is it called when a batter hits four bases on one fair ball?",
+    "options": [
+      "Home run",
+      "Ace",
+      "Birdie",
+      "Touchdown"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-22",
+    "category": "Sports",
+    "question": "In golf, what do you call a score of one under par on a hole?",
+    "options": [
+      "Birdie",
+      "Ace",
+      "Dunk",
+      "Hat trick"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-23",
+    "category": "Sports",
+    "question": "In soccer, what is it called when a player scores three goals in one match?",
+    "options": [
+      "Hat trick",
+      "Ace",
+      "Eagle",
+      "Strike"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-24",
+    "category": "Sports",
+    "question": "In football, what is the term for a score worth six points before the conversion?",
+    "options": [
+      "Touchdown",
+      "Ace",
+      "Hat trick",
+      "Home run"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-25",
+    "category": "Sports",
+    "question": "In tennis, what is a serve that the opponent cannot touch called?",
+    "options": [
+      "Ace",
+      "Touchdown",
+      "Strike",
+      "Hat trick"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-26",
+    "category": "Sports",
+    "question": "In basketball, what is it called when a player scores two points with a shot from above the rim?",
+    "options": [
+      "Dunk",
+      "Touchdown",
+      "Eagle",
+      "Birdie"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-27",
+    "category": "Sports",
+    "question": "In bowling, what do you call knocking down all ten pins with the first ball?",
+    "options": [
+      "Strike",
+      "Home run",
+      "Ace",
+      "Touchdown"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "sports-28",
+    "category": "Sports",
+    "question": "In golf, what is a score of two under par on a hole?",
+    "options": [
+      "Eagle",
+      "Home run",
+      "Dunk",
+      "Touchdown"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-1",
+    "category": "History",
+    "question": "Who was the first president of the United States?",
+    "options": [
+      "George Washington",
+      "Franklin D. Roosevelt",
+      "Mahatma Gandhi",
+      "Neil Armstrong"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-2",
+    "category": "History",
+    "question": "Who was president of the United States during the Civil War?",
+    "options": [
+      "Abraham Lincoln",
+      "Martin Luther King Jr.",
+      "Sandra Day O'Connor",
+      "Mahatma Gandhi"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-3",
+    "category": "History",
+    "question": "Who is credited with drafting the Declaration of Independence?",
+    "options": [
+      "Thomas Jefferson",
+      "Amelia Earhart",
+      "George Washington",
+      "Franklin D. Roosevelt"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-4",
+    "category": "History",
+    "question": "Which U.S. president issued the Emancipation Proclamation?",
+    "options": [
+      "Abraham Lincoln",
+      "Sandra Day O'Connor",
+      "Thomas Jefferson",
+      "Martin Luther King Jr."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-5",
+    "category": "History",
+    "question": "Which U.S. president served four terms?",
+    "options": [
+      "Franklin D. Roosevelt",
+      "Abraham Lincoln",
+      "Sandra Day O'Connor",
+      "Martin Luther King Jr."
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-6",
+    "category": "History",
+    "question": "Who led the civil rights March on Washington and delivered the “I Have a Dream” speech?",
+    "options": [
+      "Martin Luther King Jr.",
+      "Thomas Jefferson",
+      "Sandra Day O'Connor",
+      "George Washington"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-7",
+    "category": "History",
+    "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+    "options": [
+      "Amelia Earhart",
+      "George Washington",
+      "Franklin D. Roosevelt",
+      "Neil Armstrong"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-8",
+    "category": "History",
+    "question": "Who was the leader of India's nonviolent independence movement?",
+    "options": [
+      "Mahatma Gandhi",
+      "Thomas Jefferson",
+      "Franklin D. Roosevelt",
+      "Abraham Lincoln"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-9",
+    "category": "History",
+    "question": "Who was the first person to walk on the Moon?",
+    "options": [
+      "Neil Armstrong",
+      "Thomas Jefferson",
+      "Amelia Earhart",
+      "George Washington"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-10",
+    "category": "History",
+    "question": "Who was the first woman to serve on the U.S. Supreme Court?",
+    "options": [
+      "Sandra Day O'Connor",
+      "Abraham Lincoln",
+      "Neil Armstrong",
+      "George Washington"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-11",
+    "category": "History",
+    "question": "What 1773 protest involved tea being thrown into Boston Harbor?",
+    "options": [
+      "Boston Tea Party",
+      "Apollo 11",
+      "Declaration of Independence",
+      "American Civil War"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-12",
+    "category": "History",
+    "question": "What 1803 land deal doubled the size of the United States?",
+    "options": [
+      "Louisiana Purchase",
+      "American Civil War",
+      "D-Day landings",
+      "Declaration of Independence"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-13",
+    "category": "History",
+    "question": "What 1969 space mission first landed humans on the Moon?",
+    "options": [
+      "Apollo 11",
+      "Louisiana Purchase",
+      "Sinking of the Titanic",
+      "Declaration of Independence"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-14",
+    "category": "History",
+    "question": "What 1912 disaster involved a luxury liner striking an iceberg?",
+    "options": [
+      "Sinking of the Titanic",
+      "Apollo 11",
+      "Declaration of Independence",
+      "American Civil War"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-15",
+    "category": "History",
+    "question": "Which battle in 1836 became a rallying cry for Texas independence?",
+    "options": [
+      "Battle of the Alamo",
+      "Sinking of the Titanic",
+      "Apollo 11",
+      "D-Day landings"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-16",
+    "category": "History",
+    "question": "Which 1944 Allied invasion began the liberation of Western Europe?",
+    "options": [
+      "D-Day landings",
+      "Sinking of the Titanic",
+      "Apollo 11",
+      "Louisiana Purchase"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-17",
+    "category": "History",
+    "question": "What conflict between North and South was fought in the United States from 1861 to 1865?",
+    "options": [
+      "American Civil War",
+      "Sinking of the Titanic",
+      "Fall of the Berlin Wall",
+      "Boston Tea Party"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-18",
+    "category": "History",
+    "question": "Which 1989 event symbolized the end of the division of Berlin?",
+    "options": [
+      "Fall of the Berlin Wall",
+      "Boston Tea Party",
+      "American Civil War",
+      "Sinking of the Titanic"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-19",
+    "category": "History",
+    "question": "Which 1776 document announced the American colonies' separation from Britain?",
+    "options": [
+      "Declaration of Independence",
+      "Sinking of the Titanic",
+      "Apollo 11",
+      "Civil Rights Movement"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-20",
+    "category": "History",
+    "question": "What movement sought to end racial segregation and discrimination in the United States in the 1950s and 1960s?",
+    "options": [
+      "Civil Rights Movement",
+      "Declaration of Independence",
+      "Apollo 11",
+      "Boston Tea Party"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-21",
+    "category": "History",
+    "question": "In what year did the United States declare independence?",
+    "options": [
+      "1776",
+      "1917",
+      "1969",
+      "1989"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-22",
+    "category": "History",
+    "question": "In what year did World War II end?",
+    "options": [
+      "1945",
+      "1912",
+      "1861",
+      "1989"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-23",
+    "category": "History",
+    "question": "In what year did the Berlin Wall fall?",
+    "options": [
+      "1989",
+      "1861",
+      "1912",
+      "1776"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-24",
+    "category": "History",
+    "question": "In what year did humans first land on the Moon?",
+    "options": [
+      "1969",
+      "1861",
+      "1945",
+      "1912"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-25",
+    "category": "History",
+    "question": "In what year did the Titanic sink?",
+    "options": [
+      "1912",
+      "1945",
+      "1861",
+      "1989"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-26",
+    "category": "History",
+    "question": "In what year did the American Civil War begin?",
+    "options": [
+      "1861",
+      "1945",
+      "1912",
+      "1776"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-27",
+    "category": "History",
+    "question": "In what year did the United States enter World War I?",
+    "options": [
+      "1917",
+      "1776",
+      "1989",
+      "1945"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "history-28",
+    "category": "History",
+    "question": "In what year did the first modern Olympic Games take place?",
+    "options": [
+      "1896",
+      "1969",
+      "1776",
+      "1945"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-1",
+    "category": "People & Pop Culture",
+    "question": "Who is famous for saying “That's one small step for man” during the Moon landing?",
+    "options": [
+      "Neil Armstrong",
+      "Oprah Winfrey",
+      "Michelangelo",
+      "Walt Disney"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-2",
+    "category": "People & Pop Culture",
+    "question": "Which chef became widely known for her television series The French Chef?",
+    "options": [
+      "Julia Child",
+      "Fred Rogers",
+      "Michelangelo",
+      "Walt Disney"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-3",
+    "category": "People & Pop Culture",
+    "question": "Which children's television host often began with “It's a beautiful day in this neighborhood”?",
+    "options": [
+      "Fred Rogers",
+      "Neil Armstrong",
+      "Michelangelo",
+      "Leonardo da Vinci"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-4",
+    "category": "People & Pop Culture",
+    "question": "Who created the Muppets and performed Kermit the Frog?",
+    "options": [
+      "Jim Henson",
+      "J. K. Rowling",
+      "Neil Armstrong",
+      "Walt Disney"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-5",
+    "category": "People & Pop Culture",
+    "question": "Which American entertainment entrepreneur founded Disneyland?",
+    "options": [
+      "Walt Disney",
+      "Albert Einstein",
+      "Oprah Winfrey",
+      "Jim Henson"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-6",
+    "category": "People & Pop Culture",
+    "question": "Which author wrote the Harry Potter series?",
+    "options": [
+      "J. K. Rowling",
+      "Oprah Winfrey",
+      "Michelangelo",
+      "Neil Armstrong"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-7",
+    "category": "People & Pop Culture",
+    "question": "Which talk-show host gave away cars to an audience in a famous 2004 episode?",
+    "options": [
+      "Oprah Winfrey",
+      "Fred Rogers",
+      "Albert Einstein",
+      "Walt Disney"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-8",
+    "category": "People & Pop Culture",
+    "question": "Which scientist developed the theory of relativity?",
+    "options": [
+      "Albert Einstein",
+      "Michelangelo",
+      "Oprah Winfrey",
+      "Fred Rogers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-9",
+    "category": "People & Pop Culture",
+    "question": "Who painted the ceiling of the Sistine Chapel?",
+    "options": [
+      "Michelangelo",
+      "Julia Child",
+      "J. K. Rowling",
+      "Walt Disney"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-10",
+    "category": "People & Pop Culture",
+    "question": "Who painted the Mona Lisa?",
+    "options": [
+      "Leonardo da Vinci",
+      "Fred Rogers",
+      "Julia Child",
+      "Oprah Winfrey"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-11",
+    "category": "People & Pop Culture",
+    "question": "What is the name of Mickey Mouse's longtime girlfriend?",
+    "options": [
+      "Minnie Mouse",
+      "Kermit the Frog",
+      "Popeye",
+      "Cinderella"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-12",
+    "category": "People & Pop Culture",
+    "question": "What is the name of the cowboy doll in Toy Story?",
+    "options": [
+      "Woody",
+      "Alfred Pennyworth",
+      "Sherlock Holmes",
+      "SpongeBob SquarePants"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-13",
+    "category": "People & Pop Culture",
+    "question": "What is the name of the space ranger toy in Toy Story?",
+    "options": [
+      "Buzz Lightyear",
+      "Kermit the Frog",
+      "Popeye",
+      "Alfred Pennyworth"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-14",
+    "category": "People & Pop Culture",
+    "question": "What is the name of the green frog who leads the Muppets?",
+    "options": [
+      "Kermit the Frog",
+      "Sherlock Holmes",
+      "Minnie Mouse",
+      "Alfred Pennyworth"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-15",
+    "category": "People & Pop Culture",
+    "question": "What is the name of Batman's butler?",
+    "options": [
+      "Alfred Pennyworth",
+      "Woody",
+      "Buzz Lightyear",
+      "Charlie Brown"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-16",
+    "category": "People & Pop Culture",
+    "question": "Who lives in a pineapple under the sea?",
+    "options": [
+      "SpongeBob SquarePants",
+      "Alfred Pennyworth",
+      "Minnie Mouse",
+      "Charlie Brown"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-17",
+    "category": "People & Pop Culture",
+    "question": "Which Peanuts character owns a beagle named Snoopy?",
+    "options": [
+      "Charlie Brown",
+      "Buzz Lightyear",
+      "Sherlock Holmes",
+      "Kermit the Frog"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-18",
+    "category": "People & Pop Culture",
+    "question": "Which fictional detective lives at 221B Baker Street?",
+    "options": [
+      "Sherlock Holmes",
+      "SpongeBob SquarePants",
+      "Cinderella",
+      "Charlie Brown"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-19",
+    "category": "People & Pop Culture",
+    "question": "Which Disney princess loses a glass slipper?",
+    "options": [
+      "Cinderella",
+      "Alfred Pennyworth",
+      "Buzz Lightyear",
+      "Sherlock Holmes"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-20",
+    "category": "People & Pop Culture",
+    "question": "Which cartoon sailor gains strength from eating spinach?",
+    "options": [
+      "Popeye",
+      "Kermit the Frog",
+      "Cinderella",
+      "SpongeBob SquarePants"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-21",
+    "category": "People & Pop Culture",
+    "question": "Which brand is known for the slogan “Just Do It”?",
+    "options": [
+      "Nike",
+      "Apple",
+      "LEGO",
+      "M&M's"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-22",
+    "category": "People & Pop Culture",
+    "question": "Which fast-food chain is known for the Golden Arches?",
+    "options": [
+      "McDonald's",
+      "Nike",
+      "Apple",
+      "LEGO"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-23",
+    "category": "People & Pop Culture",
+    "question": "Which candy brand is associated with the slogan “Melts in your mouth, not in your hands”?",
+    "options": [
+      "M&M's",
+      "LEGO",
+      "Nike",
+      "McDonald's"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-24",
+    "category": "People & Pop Culture",
+    "question": "Which toy company makes the Barbie doll?",
+    "options": [
+      "Mattel",
+      "McDonald's",
+      "M&M's",
+      "Nike"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-25",
+    "category": "People & Pop Culture",
+    "question": "Which company makes the iPhone?",
+    "options": [
+      "Apple",
+      "Sony",
+      "McDonald's",
+      "Nike"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-26",
+    "category": "People & Pop Culture",
+    "question": "Which company makes the PlayStation console?",
+    "options": [
+      "Sony",
+      "Mattel",
+      "Apple",
+      "Burger King"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-27",
+    "category": "People & Pop Culture",
+    "question": "Which company makes LEGO bricks?",
+    "options": [
+      "LEGO",
+      "Sony",
+      "McDonald's",
+      "Mattel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "people-pop-culture-28",
+    "category": "People & Pop Culture",
+    "question": "Which restaurant chain is known for the Whopper?",
+    "options": [
+      "Burger King",
+      "McDonald's",
+      "Nike",
+      "LEGO"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-1",
+    "category": "Geography",
+    "question": "Which country has the city of Rome as its capital?",
+    "options": [
+      "Italy",
+      "Argentina",
+      "Ireland",
+      "Thailand"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-2",
+    "category": "Geography",
+    "question": "Which country has Tokyo as its capital?",
+    "options": [
+      "Japan",
+      "Brazil",
+      "Italy",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-3",
+    "category": "Geography",
+    "question": "Which country has Ottawa as its capital?",
+    "options": [
+      "Canada",
+      "Spain",
+      "Australia",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-4",
+    "category": "Geography",
+    "question": "Which country has Madrid as its capital?",
+    "options": [
+      "Spain",
+      "Australia",
+      "Greece",
+      "Japan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-5",
+    "category": "Geography",
+    "question": "Which country has Paris as its capital?",
+    "options": [
+      "France",
+      "Brazil",
+      "Italy",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-6",
+    "category": "Geography",
+    "question": "Which country has Cairo as its capital?",
+    "options": [
+      "Egypt",
+      "Brazil",
+      "Italy",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-7",
+    "category": "Geography",
+    "question": "Which country has Berlin as its capital?",
+    "options": [
+      "Germany",
+      "Spain",
+      "Australia",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-8",
+    "category": "Geography",
+    "question": "Which country has Canberra as its capital?",
+    "options": [
+      "Australia",
+      "New Zealand",
+      "Greece",
+      "Argentina"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-9",
+    "category": "Geography",
+    "question": "Which country has Brasília as its capital?",
+    "options": [
+      "Brazil",
+      "New Zealand",
+      "Greece",
+      "Argentina"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-10",
+    "category": "Geography",
+    "question": "Which country has Seoul as its capital?",
+    "options": [
+      "South Korea",
+      "Brazil",
+      "Italy",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-11",
+    "category": "Geography",
+    "question": "Which country has Bangkok as its capital?",
+    "options": [
+      "Thailand",
+      "Spain",
+      "South Korea",
+      "Canada"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-12",
+    "category": "Geography",
+    "question": "Which country has Athens as its capital?",
+    "options": [
+      "Greece",
+      "Spain",
+      "Australia",
+      "Japan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-13",
+    "category": "Geography",
+    "question": "Which country has Dublin as its capital?",
+    "options": [
+      "Ireland",
+      "Spain",
+      "Australia",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-14",
+    "category": "Geography",
+    "question": "Which country has Wellington as its capital?",
+    "options": [
+      "New Zealand",
+      "Egypt",
+      "France",
+      "Italy"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-15",
+    "category": "Geography",
+    "question": "Which country has Buenos Aires as its capital?",
+    "options": [
+      "Argentina",
+      "France",
+      "Italy",
+      "South Korea"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-16",
+    "category": "Geography",
+    "question": "Which U.S. state is known as the Sunshine State?",
+    "options": [
+      "Florida",
+      "Georgia",
+      "Arizona",
+      "Texas"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-17",
+    "category": "Geography",
+    "question": "Which U.S. state has the nickname the Lone Star State?",
+    "options": [
+      "Texas",
+      "New York",
+      "California",
+      "Hawaii"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-18",
+    "category": "Geography",
+    "question": "Which U.S. state is nicknamed the Aloha State?",
+    "options": [
+      "Hawaii",
+      "California",
+      "Arizona",
+      "New Jersey"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-19",
+    "category": "Geography",
+    "question": "Which U.S. state is nicknamed the Grand Canyon State?",
+    "options": [
+      "Arizona",
+      "Nebraska",
+      "Texas",
+      "New Jersey"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-20",
+    "category": "Geography",
+    "question": "Which U.S. state is nicknamed the Peach State?",
+    "options": [
+      "Georgia",
+      "California",
+      "Arizona",
+      "New Jersey"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-21",
+    "category": "Geography",
+    "question": "Which U.S. state is nicknamed the Empire State?",
+    "options": [
+      "New York",
+      "Nebraska",
+      "Tennessee",
+      "Florida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-22",
+    "category": "Geography",
+    "question": "Which U.S. state is nicknamed the Golden State?",
+    "options": [
+      "California",
+      "Nebraska",
+      "Tennessee",
+      "Florida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-23",
+    "category": "Geography",
+    "question": "Which U.S. state is nicknamed the Cornhusker State?",
+    "options": [
+      "Nebraska",
+      "New Jersey",
+      "Arizona",
+      "Hawaii"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-24",
+    "category": "Geography",
+    "question": "Which U.S. state is nicknamed the Volunteer State?",
+    "options": [
+      "Tennessee",
+      "Florida",
+      "New York",
+      "Hawaii"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-25",
+    "category": "Geography",
+    "question": "Which U.S. state is nicknamed the Garden State?",
+    "options": [
+      "New Jersey",
+      "Nebraska",
+      "Tennessee",
+      "Florida"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-26",
+    "category": "Geography",
+    "question": "What is the tallest mountain above sea level?",
+    "options": [
+      "Mount Everest",
+      "Sahara Desert",
+      "River Thames",
+      "Indian Ocean"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-27",
+    "category": "Geography",
+    "question": "What is the world's largest ocean?",
+    "options": [
+      "Pacific Ocean",
+      "Sahara Desert",
+      "Pyrenees",
+      "River Thames"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-28",
+    "category": "Geography",
+    "question": "Which ocean lies between Africa and Australia?",
+    "options": [
+      "Indian Ocean",
+      "Pyrenees",
+      "Pacific Ocean",
+      "Nile River"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-29",
+    "category": "Geography",
+    "question": "Which desert covers much of northern Africa?",
+    "options": [
+      "Sahara Desert",
+      "Mediterranean Sea",
+      "River Thames",
+      "Pacific Ocean"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-30",
+    "category": "Geography",
+    "question": "Which river runs through Egypt and empties into the Mediterranean?",
+    "options": [
+      "Nile River",
+      "Indian Ocean",
+      "Mediterranean Sea",
+      "Mount Everest"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-31",
+    "category": "Geography",
+    "question": "Which mountain range separates France and Spain?",
+    "options": [
+      "Pyrenees",
+      "Mediterranean Sea",
+      "Nile River",
+      "River Thames"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-32",
+    "category": "Geography",
+    "question": "Which sea lies between southern Europe and northern Africa?",
+    "options": [
+      "Mediterranean Sea",
+      "Sahara Desert",
+      "Pyrenees",
+      "Pacific Ocean"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "geography-33",
+    "category": "Geography",
+    "question": "Which river flows through London?",
+    "options": [
+      "River Thames",
+      "Mediterranean Sea",
+      "Nile River",
+      "Indian Ocean"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-1",
+    "category": "Science & Nature",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Earth",
+      "Uranus",
+      "Saturn"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-2",
+    "category": "Science & Nature",
+    "question": "Which planet is known as the Red Planet?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Earth",
+      "Saturn"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-3",
+    "category": "Science & Nature",
+    "question": "Which planet has the most prominent visible rings?",
+    "options": [
+      "Saturn",
+      "Mercury",
+      "Venus",
+      "Mars"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-4",
+    "category": "Science & Nature",
+    "question": "Which is the largest planet in our solar system?",
+    "options": [
+      "Jupiter",
+      "Neptune",
+      "Earth",
+      "Venus"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-5",
+    "category": "Science & Nature",
+    "question": "Which planet is famous for its Great Dark Spot observed by Voyager 2?",
+    "options": [
+      "Neptune",
+      "Mercury",
+      "Mars",
+      "Jupiter"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-6",
+    "category": "Science & Nature",
+    "question": "Which planet is sometimes called Earth's twin because of its similar size?",
+    "options": [
+      "Venus",
+      "Uranus",
+      "Neptune",
+      "Earth"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-7",
+    "category": "Science & Nature",
+    "question": "Which planet rotates on its side with an axial tilt of about 98 degrees?",
+    "options": [
+      "Uranus",
+      "Saturn",
+      "Jupiter",
+      "Mercury"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-8",
+    "category": "Science & Nature",
+    "question": "Which planet is our home?",
+    "options": [
+      "Earth",
+      "Venus",
+      "Uranus",
+      "Neptune"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-9",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Cu",
+      "O",
+      "K"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-10",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for silver?",
+    "options": [
+      "Ag",
+      "He",
+      "O",
+      "C"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-11",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for iron?",
+    "options": [
+      "Fe",
+      "Cu",
+      "O",
+      "K"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-12",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for sodium?",
+    "options": [
+      "Na",
+      "He",
+      "O",
+      "C"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-13",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for potassium?",
+    "options": [
+      "K",
+      "He",
+      "Fe",
+      "Cu"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-14",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for copper?",
+    "options": [
+      "Cu",
+      "He",
+      "O",
+      "C"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-15",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for oxygen?",
+    "options": [
+      "O",
+      "He",
+      "C",
+      "H"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-16",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for carbon?",
+    "options": [
+      "C",
+      "He",
+      "O",
+      "H"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-17",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for hydrogen?",
+    "options": [
+      "H",
+      "O",
+      "He",
+      "Au"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-18",
+    "category": "Science & Nature",
+    "question": "What is the chemical symbol for helium?",
+    "options": [
+      "He",
+      "O",
+      "C",
+      "H"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-19",
+    "category": "Science & Nature",
+    "question": "Which mammal can fly using its own wings?",
+    "options": [
+      "Bat",
+      "Lion",
+      "Elephant",
+      "Octopus"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-20",
+    "category": "Science & Nature",
+    "question": "Which animal is the largest living mammal?",
+    "options": [
+      "Blue whale",
+      "Zebra",
+      "Giraffe",
+      "Lion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-21",
+    "category": "Science & Nature",
+    "question": "Which bird is famous for mimicking human speech?",
+    "options": [
+      "Parrot",
+      "Zebra",
+      "Bat",
+      "Blue whale"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-22",
+    "category": "Science & Nature",
+    "question": "Which Australian marsupial eats mostly eucalyptus leaves?",
+    "options": [
+      "Koala",
+      "Elephant",
+      "Lion",
+      "Blue whale"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-23",
+    "category": "Science & Nature",
+    "question": "Which big cat is known for living in prides?",
+    "options": [
+      "Lion",
+      "Parrot",
+      "Blue whale",
+      "Zebra"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-24",
+    "category": "Science & Nature",
+    "question": "Which black-and-white striped animal is native to Africa?",
+    "options": [
+      "Zebra",
+      "Elephant",
+      "Bat",
+      "Blue whale"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-25",
+    "category": "Science & Nature",
+    "question": "Which animal uses a long trunk for drinking and grasping food?",
+    "options": [
+      "Elephant",
+      "Octopus",
+      "Koala",
+      "Lion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-26",
+    "category": "Science & Nature",
+    "question": "Which reptile changes color and has independently moving eyes?",
+    "options": [
+      "Chameleon",
+      "Octopus",
+      "Koala",
+      "Lion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-27",
+    "category": "Science & Nature",
+    "question": "Which animal has three hearts and eight arms?",
+    "options": [
+      "Octopus",
+      "Lion",
+      "Elephant",
+      "Zebra"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "science-nature-28",
+    "category": "Science & Nature",
+    "question": "Which animal is the tallest living land animal?",
+    "options": [
+      "Giraffe",
+      "Zebra",
+      "Elephant",
+      "Chameleon"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-1",
+    "category": "Objects & Inventions",
+    "question": "Which invention is most closely associated with Alexander Graham Bell's 1876 patent?",
+    "options": [
+      "Telephone",
+      "Photocopier",
+      "Refrigerator",
+      "Sewing machine"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-2",
+    "category": "Objects & Inventions",
+    "question": "Which invention made nighttime electric lighting practical in homes?",
+    "options": [
+      "Incandescent light bulb",
+      "Microwave oven",
+      "Sewing machine",
+      "Elevator"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-3",
+    "category": "Objects & Inventions",
+    "question": "Which invention uses radio waves to cook food quickly?",
+    "options": [
+      "Microwave oven",
+      "Elevator",
+      "Television",
+      "Refrigerator"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-4",
+    "category": "Objects & Inventions",
+    "question": "Which invention lets you watch broadcast moving pictures at home?",
+    "options": [
+      "Television",
+      "Vacuum cleaner",
+      "Incandescent light bulb",
+      "Elevator"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-5",
+    "category": "Objects & Inventions",
+    "question": "Which invention makes it easy to copy documents onto paper?",
+    "options": [
+      "Photocopier",
+      "Elevator",
+      "Refrigerator",
+      "Telephone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-6",
+    "category": "Objects & Inventions",
+    "question": "Which invention uses a needle and thread to stitch fabric?",
+    "options": [
+      "Sewing machine",
+      "Incandescent light bulb",
+      "Elevator",
+      "Telephone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-7",
+    "category": "Objects & Inventions",
+    "question": "Which invention allows buildings to move people vertically between floors?",
+    "options": [
+      "Elevator",
+      "Television",
+      "Microwave oven",
+      "Incandescent light bulb"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-8",
+    "category": "Objects & Inventions",
+    "question": "Which invention cleans floors using suction?",
+    "options": [
+      "Vacuum cleaner",
+      "Sewing machine",
+      "Photocopier",
+      "Elevator"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-9",
+    "category": "Objects & Inventions",
+    "question": "Which invention uses blades to circulate air in a room?",
+    "options": [
+      "Electric fan",
+      "Elevator",
+      "Sewing machine",
+      "Telephone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-10",
+    "category": "Objects & Inventions",
+    "question": "Which invention preserves food by keeping it cold?",
+    "options": [
+      "Refrigerator",
+      "Television",
+      "Photocopier",
+      "Electric fan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-11",
+    "category": "Objects & Inventions",
+    "question": "What tool measures air temperature?",
+    "options": [
+      "Thermometer",
+      "Stopwatch",
+      "Telescope",
+      "Protractor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-12",
+    "category": "Objects & Inventions",
+    "question": "What instrument measures atmospheric pressure?",
+    "options": [
+      "Barometer",
+      "Seismograph",
+      "Microscope",
+      "Protractor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-13",
+    "category": "Objects & Inventions",
+    "question": "What instrument shows direction using a magnetic needle?",
+    "options": [
+      "Compass",
+      "Stopwatch",
+      "Telescope",
+      "Microscope"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-14",
+    "category": "Objects & Inventions",
+    "question": "What device measures elapsed time with a start and stop button?",
+    "options": [
+      "Stopwatch",
+      "Telescope",
+      "Microscope",
+      "Barometer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-15",
+    "category": "Objects & Inventions",
+    "question": "What tool helps you see distant stars and planets?",
+    "options": [
+      "Telescope",
+      "Seismograph",
+      "Barometer",
+      "Compass"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-16",
+    "category": "Objects & Inventions",
+    "question": "What instrument magnifies tiny cells and organisms?",
+    "options": [
+      "Microscope",
+      "Ammeter",
+      "Compass",
+      "Protractor"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-17",
+    "category": "Objects & Inventions",
+    "question": "What device detects and measures earthquakes?",
+    "options": [
+      "Seismograph",
+      "Microscope",
+      "Compass",
+      "Ammeter"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-18",
+    "category": "Objects & Inventions",
+    "question": "What instrument measures electrical current in amperes?",
+    "options": [
+      "Ammeter",
+      "Stopwatch",
+      "Barometer",
+      "Compass"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-19",
+    "category": "Objects & Inventions",
+    "question": "What tool is used to measure angles in degrees?",
+    "options": [
+      "Protractor",
+      "Telescope",
+      "Microscope",
+      "Compass"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-20",
+    "category": "Objects & Inventions",
+    "question": "What instrument measures wind speed?",
+    "options": [
+      "Anemometer",
+      "Telescope",
+      "Thermometer",
+      "Compass"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-21",
+    "category": "Objects & Inventions",
+    "question": "What does the abbreviation GPS stand for?",
+    "options": [
+      "Global Positioning System",
+      "Wireless network",
+      "Uniform Resource Locator",
+      "Portable Document Format"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-22",
+    "category": "Objects & Inventions",
+    "question": "What does USB stand for?",
+    "options": [
+      "Universal Serial Bus",
+      "Uniform Resource Locator",
+      "Central Processing Unit",
+      "Wireless network"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-23",
+    "category": "Objects & Inventions",
+    "question": "What does Wi-Fi most commonly allow devices to connect to without cables?",
+    "options": [
+      "Wireless network",
+      "Global Positioning System",
+      "Portable Document Format",
+      "Light-Emitting Diode"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-24",
+    "category": "Objects & Inventions",
+    "question": "What does PDF stand for?",
+    "options": [
+      "Portable Document Format",
+      "Uniform Resource Locator",
+      "Central Processing Unit",
+      "Wireless network"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-25",
+    "category": "Objects & Inventions",
+    "question": "What does URL stand for?",
+    "options": [
+      "Uniform Resource Locator",
+      "Central Processing Unit",
+      "Wireless network",
+      "Random Access Memory"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-26",
+    "category": "Objects & Inventions",
+    "question": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Uniform Resource Locator",
+      "Wireless network",
+      "Random Access Memory"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-27",
+    "category": "Objects & Inventions",
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "Portable Document Format",
+      "Global Positioning System",
+      "Uniform Resource Locator"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-28",
+    "category": "Objects & Inventions",
+    "question": "What does RAM stand for?",
+    "options": [
+      "Random Access Memory",
+      "Uniform Resource Locator",
+      "Central Processing Unit",
+      "Wireless network"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-29",
+    "category": "Objects & Inventions",
+    "question": "What does QR stand for in QR code?",
+    "options": [
+      "Quick Response",
+      "Light-Emitting Diode",
+      "Central Processing Unit",
+      "Uniform Resource Locator"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "objects-inventions-30",
+    "category": "Objects & Inventions",
+    "question": "What does LED stand for?",
+    "options": [
+      "Light-Emitting Diode",
+      "Uniform Resource Locator",
+      "Central Processing Unit",
+      "Wireless network"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-1",
+    "category": "Bible",
+    "question": "Who built an ark before the flood?",
+    "options": [
+      "Noah",
+      "Solomon",
+      "Jonah",
+      "Elijah"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-2",
+    "category": "Bible",
+    "question": "Who was swallowed by a great fish according to the Book of Jonah?",
+    "options": [
+      "Jonah",
+      "Elijah",
+      "Noah",
+      "Daniel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-3",
+    "category": "Bible",
+    "question": "Who was thrown into a den of lions?",
+    "options": [
+      "Daniel",
+      "Peter",
+      "Moses",
+      "John"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-4",
+    "category": "Bible",
+    "question": "Who defeated Goliath with a sling and a stone?",
+    "options": [
+      "David",
+      "Solomon",
+      "Noah",
+      "Matthew"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-5",
+    "category": "Bible",
+    "question": "Who led the Israelites out of Egypt?",
+    "options": [
+      "Moses",
+      "Peter",
+      "Jonah",
+      "Joseph"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-6",
+    "category": "Bible",
+    "question": "Who was the mother of Jesus?",
+    "options": [
+      "Mary",
+      "Joseph",
+      "Noah",
+      "Peter"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-7",
+    "category": "Bible",
+    "question": "Who baptized Jesus in the Jordan River?",
+    "options": [
+      "John the Baptist",
+      "Daniel",
+      "Zacchaeus",
+      "Moses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-8",
+    "category": "Bible",
+    "question": "Who denied knowing Jesus three times?",
+    "options": [
+      "Peter",
+      "John the Baptist",
+      "Samson",
+      "Joseph"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-9",
+    "category": "Bible",
+    "question": "Who was sold into slavery by his brothers and later ruled in Egypt?",
+    "options": [
+      "Joseph",
+      "Solomon",
+      "Saul",
+      "Eve"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-10",
+    "category": "Bible",
+    "question": "Who was known for his extraordinary strength and long hair?",
+    "options": [
+      "Samson",
+      "John the Baptist",
+      "Eve",
+      "Noah"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-11",
+    "category": "Bible",
+    "question": "Who was Israel's first king?",
+    "options": [
+      "Saul",
+      "Joseph",
+      "Noah",
+      "Peter"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-12",
+    "category": "Bible",
+    "question": "Who was Ruth's mother-in-law?",
+    "options": [
+      "Naomi",
+      "Eutychus",
+      "Mary",
+      "Eve"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-13",
+    "category": "Bible",
+    "question": "Who built the first temple in Jerusalem?",
+    "options": [
+      "Solomon",
+      "Daniel",
+      "John",
+      "Moses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-14",
+    "category": "Bible",
+    "question": "Who was taken up to heaven in a whirlwind?",
+    "options": [
+      "Elijah",
+      "Jonah",
+      "Samson",
+      "Eutychus"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-15",
+    "category": "Bible",
+    "question": "Who fell asleep during Paul's preaching and fell from a third-story window?",
+    "options": [
+      "Eutychus",
+      "John the Baptist",
+      "Joseph",
+      "Samson"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-16",
+    "category": "Bible",
+    "question": "Who climbed a sycamore-fig tree to see Jesus?",
+    "options": [
+      "Zacchaeus",
+      "Noah",
+      "Naomi",
+      "John the Baptist"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-17",
+    "category": "Bible",
+    "question": "Who was the tax collector called by Jesus to follow him in Matthew 9?",
+    "options": [
+      "Matthew",
+      "John the Baptist",
+      "Naomi",
+      "Joseph"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-18",
+    "category": "Bible",
+    "question": "Who was called the disciple whom Jesus loved in the Gospel of John?",
+    "options": [
+      "John",
+      "Solomon",
+      "Saul",
+      "Eve"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-19",
+    "category": "Bible",
+    "question": "Who received the Ten Commandments at Mount Sinai?",
+    "options": [
+      "Moses",
+      "Noah",
+      "Joseph",
+      "Mary"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-20",
+    "category": "Bible",
+    "question": "Who was the first woman according to Genesis?",
+    "options": [
+      "Eve",
+      "John",
+      "John the Baptist",
+      "Peter"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-21",
+    "category": "Bible",
+    "question": "Which Bible book begins “In the beginning God created the heavens and the earth”?",
+    "options": [
+      "Genesis",
+      "Jonah",
+      "John",
+      "Psalms"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-22",
+    "category": "Bible",
+    "question": "Which Bible book tells the story of the walls of Jericho falling?",
+    "options": [
+      "Joshua",
+      "Esther",
+      "Acts",
+      "Daniel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-23",
+    "category": "Bible",
+    "question": "Which Bible book contains the story of the fiery furnace and three Jewish men?",
+    "options": [
+      "Daniel",
+      "Psalms",
+      "John",
+      "Luke"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-24",
+    "category": "Bible",
+    "question": "Which Bible book includes the account of Pentecost and the early church?",
+    "options": [
+      "Acts",
+      "Esther",
+      "Daniel",
+      "Psalms"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-25",
+    "category": "Bible",
+    "question": "Which Bible book is a collection of songs and prayers?",
+    "options": [
+      "Psalms",
+      "Joshua",
+      "Jonah",
+      "Daniel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-26",
+    "category": "Bible",
+    "question": "Which Bible book tells the story of a woman who becomes queen of Persia?",
+    "options": [
+      "Esther",
+      "Daniel",
+      "Psalms",
+      "Revelation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-27",
+    "category": "Bible",
+    "question": "Which Bible book tells of a reluctant prophet sent to Nineveh?",
+    "options": [
+      "Jonah",
+      "Genesis",
+      "Joshua",
+      "Luke"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-28",
+    "category": "Bible",
+    "question": "Which Bible book is the last book of the New Testament?",
+    "options": [
+      "Revelation",
+      "Psalms",
+      "Esther",
+      "Joshua"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-29",
+    "category": "Bible",
+    "question": "Which Gospel includes the parable of the Good Samaritan?",
+    "options": [
+      "Luke",
+      "Esther",
+      "John",
+      "Genesis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "bible-30",
+    "category": "Bible",
+    "question": "Which Gospel begins with “In the beginning was the Word”?",
+    "options": [
+      "John",
+      "Psalms",
+      "Acts",
+      "Genesis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-1",
+    "category": "Food & Drink",
+    "question": "What legume is traditionally used to make hummus?",
+    "options": [
+      "Chickpeas",
+      "Basil",
+      "Almond",
+      "Honey"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-2",
+    "category": "Food & Drink",
+    "question": "What fruit is the main ingredient in guacamole?",
+    "options": [
+      "Avocado",
+      "Sesame",
+      "Honey",
+      "Tiramisu"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-3",
+    "category": "Food & Drink",
+    "question": "What grain is the main ingredient in traditional risotto?",
+    "options": [
+      "Rice",
+      "Chickpeas",
+      "Almond",
+      "Basil"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-4",
+    "category": "Food & Drink",
+    "question": "What Italian dessert is made with coffee-soaked ladyfingers and mascarpone?",
+    "options": [
+      "Tiramisu",
+      "Honey",
+      "Napa cabbage",
+      "Orzo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-5",
+    "category": "Food & Drink",
+    "question": "What is the primary ingredient in sauerkraut?",
+    "options": [
+      "Cabbage",
+      "Lemon",
+      "Basil",
+      "Pineapple"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-6",
+    "category": "Food & Drink",
+    "question": "What nut is used to make traditional marzipan?",
+    "options": [
+      "Almond",
+      "Tiramisu",
+      "Avocado",
+      "Orzo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-7",
+    "category": "Food & Drink",
+    "question": "Which fruit is dried to make a prune?",
+    "options": [
+      "Plum",
+      "Cream",
+      "Avocado",
+      "Cabbage"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-8",
+    "category": "Food & Drink",
+    "question": "Which fruit is dried to make a raisin?",
+    "options": [
+      "Grape",
+      "Plum",
+      "Orzo",
+      "Rice"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-9",
+    "category": "Food & Drink",
+    "question": "What vegetable is usually fermented to make traditional kimchi?",
+    "options": [
+      "Napa cabbage",
+      "Pineapple",
+      "Cabbage",
+      "Sesame"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-10",
+    "category": "Food & Drink",
+    "question": "What tropical fruit is used to make a piña colada alongside coconut?",
+    "options": [
+      "Pineapple",
+      "Chickpeas",
+      "Plum",
+      "Soybean"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-11",
+    "category": "Food & Drink",
+    "question": "What dairy product is churned to make butter?",
+    "options": [
+      "Cream",
+      "Lemon",
+      "Cabbage",
+      "Basil"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-12",
+    "category": "Food & Drink",
+    "question": "What grain is traditionally used to make Japanese sake?",
+    "options": [
+      "Rice",
+      "Honey",
+      "Cream",
+      "Orzo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-13",
+    "category": "Food & Drink",
+    "question": "What seed is ground into tahini?",
+    "options": [
+      "Sesame",
+      "Lemon",
+      "Cabbage",
+      "Rice"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-14",
+    "category": "Food & Drink",
+    "question": "What fruit provides the juice in traditional lemonade?",
+    "options": [
+      "Lemon",
+      "Cabbage",
+      "Plum",
+      "Orzo"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-15",
+    "category": "Food & Drink",
+    "question": "What sweetener is made naturally by honeybees?",
+    "options": [
+      "Honey",
+      "Tiramisu",
+      "Avocado",
+      "Lemon"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-16",
+    "category": "Food & Drink",
+    "question": "What type of pasta is shaped like small rice grains?",
+    "options": [
+      "Orzo",
+      "Chickpeas",
+      "Plum",
+      "Grape"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-17",
+    "category": "Food & Drink",
+    "question": "Which cheese is traditionally used on a classic Margherita pizza?",
+    "options": [
+      "Mozzarella",
+      "Cream",
+      "Rice",
+      "Almond"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-18",
+    "category": "Food & Drink",
+    "question": "What is the main ingredient of traditional falafel?",
+    "options": [
+      "Chickpeas",
+      "Tiramisu",
+      "Pineapple",
+      "Mozzarella"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-19",
+    "category": "Food & Drink",
+    "question": "What type of bean is used to make edamame?",
+    "options": [
+      "Soybean",
+      "Chickpeas",
+      "Lemon",
+      "Basil"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-20",
+    "category": "Food & Drink",
+    "question": "What ingredient gives traditional pesto its distinctive green color?",
+    "options": [
+      "Basil",
+      "Chickpeas",
+      "Soybean",
+      "Almond"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-21",
+    "category": "Food & Drink",
+    "question": "Which country is associated with sushi?",
+    "options": [
+      "Japan",
+      "Greece",
+      "Thailand",
+      "Vietnam"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-22",
+    "category": "Food & Drink",
+    "question": "Which country is associated with tacos?",
+    "options": [
+      "Mexico",
+      "Greece",
+      "Thailand",
+      "Vietnam"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-23",
+    "category": "Food & Drink",
+    "question": "Which country is associated with paella?",
+    "options": [
+      "Spain",
+      "Vietnam",
+      "United Kingdom",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-24",
+    "category": "Food & Drink",
+    "question": "Which country is associated with pho?",
+    "options": [
+      "Vietnam",
+      "Mexico",
+      "Thailand",
+      "Spain"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-25",
+    "category": "Food & Drink",
+    "question": "Which country is associated with moussaka?",
+    "options": [
+      "Greece",
+      "Thailand",
+      "South Korea",
+      "Japan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-26",
+    "category": "Food & Drink",
+    "question": "Which country is associated with bratwurst?",
+    "options": [
+      "Germany",
+      "Mexico",
+      "United Kingdom",
+      "Greece"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-27",
+    "category": "Food & Drink",
+    "question": "Which country is associated with bibimbap?",
+    "options": [
+      "South Korea",
+      "Greece",
+      "Thailand",
+      "Japan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-28",
+    "category": "Food & Drink",
+    "question": "Which country is associated with poutine?",
+    "options": [
+      "Canada",
+      "Spain",
+      "South Korea",
+      "Germany"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-29",
+    "category": "Food & Drink",
+    "question": "Which country is associated with pad thai?",
+    "options": [
+      "Thailand",
+      "Greece",
+      "South Korea",
+      "Japan"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "food-drink-30",
+    "category": "Food & Drink",
+    "question": "Which country is associated with fish and chips?",
+    "options": [
+      "United Kingdom",
+      "Greece",
+      "Japan",
+      "Canada"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-1",
+    "category": "Random Knowledge",
+    "question": "How many sides does a hexagon have?",
+    "options": [
+      "6",
+      "16",
+      "120",
+      "50"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-2",
+    "category": "Random Knowledge",
+    "question": "How many sides does an octagon have?",
+    "options": [
+      "8",
+      "16",
+      "5",
+      "60"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-3",
+    "category": "Random Knowledge",
+    "question": "How many players from one team are on the field in baseball on defense?",
+    "options": [
+      "9",
+      "7",
+      "50",
+      "52"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-4",
+    "category": "Random Knowledge",
+    "question": "How many strings does a standard violin have?",
+    "options": [
+      "4",
+      "3",
+      "120",
+      "52"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-5",
+    "category": "Random Knowledge",
+    "question": "How many feet are in a yard?",
+    "options": [
+      "3",
+      "9",
+      "8",
+      "52"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-6",
+    "category": "Random Knowledge",
+    "question": "How many inches are in a foot?",
+    "options": [
+      "12",
+      "8",
+      "5",
+      "360"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-7",
+    "category": "Random Knowledge",
+    "question": "How many days are in a leap year?",
+    "options": [
+      "366",
+      "50",
+      "120",
+      "12"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-8",
+    "category": "Random Knowledge",
+    "question": "How many colors are traditionally named in a rainbow?",
+    "options": [
+      "7",
+      "60",
+      "4",
+      "360"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-9",
+    "category": "Random Knowledge",
+    "question": "How many degrees are in a full circle?",
+    "options": [
+      "360",
+      "9",
+      "10",
+      "7"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-10",
+    "category": "Random Knowledge",
+    "question": "How many cards are in a standard deck without jokers?",
+    "options": [
+      "52",
+      "7",
+      "60",
+      "4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-11",
+    "category": "Random Knowledge",
+    "question": "How many minutes are in two hours?",
+    "options": [
+      "120",
+      "360",
+      "12",
+      "52"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-12",
+    "category": "Random Knowledge",
+    "question": "How many ounces are in a U.S. customary pound?",
+    "options": [
+      "16",
+      "120",
+      "5",
+      "10"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-13",
+    "category": "Random Knowledge",
+    "question": "How many millimeters are in a centimeter?",
+    "options": [
+      "10",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-14",
+    "category": "Random Knowledge",
+    "question": "How many planets are in the solar system under the IAU definition?",
+    "options": [
+      "8",
+      "7",
+      "120",
+      "3"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-15",
+    "category": "Random Knowledge",
+    "question": "How many years are in a decade?",
+    "options": [
+      "10",
+      "366",
+      "8",
+      "120"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-16",
+    "category": "Random Knowledge",
+    "question": "How many sides does a pentagon have?",
+    "options": [
+      "5",
+      "16",
+      "60",
+      "366"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-17",
+    "category": "Random Knowledge",
+    "question": "How many sides does a triangle have?",
+    "options": [
+      "3",
+      "16",
+      "5",
+      "60"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-18",
+    "category": "Random Knowledge",
+    "question": "How many minutes are in an hour?",
+    "options": [
+      "60",
+      "120",
+      "3",
+      "6"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-19",
+    "category": "Random Knowledge",
+    "question": "How many states are in the United States?",
+    "options": [
+      "50",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-20",
+    "category": "Random Knowledge",
+    "question": "How many months are in a year?",
+    "options": [
+      "12",
+      "360",
+      "8",
+      "4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-21",
+    "category": "Random Knowledge",
+    "question": "Which board game features properties such as Boardwalk and Park Place?",
+    "options": [
+      "Monopoly",
+      "Rubik's Cube",
+      "Pictionary",
+      "UNO"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-22",
+    "category": "Random Knowledge",
+    "question": "Which game uses letter tiles with point values to make words?",
+    "options": [
+      "Scrabble",
+      "Pictionary",
+      "Connect 4",
+      "Rubik's Cube"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-23",
+    "category": "Random Knowledge",
+    "question": "Which game has a plastic tower with colored discs and players who connect four?",
+    "options": [
+      "Connect 4",
+      "Taboo",
+      "UNO",
+      "Scrabble"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-24",
+    "category": "Random Knowledge",
+    "question": "Which game is played with cards numbered and colored, plus Skip and Reverse cards?",
+    "options": [
+      "UNO",
+      "Clue",
+      "Pictionary",
+      "Connect 4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-25",
+    "category": "Random Knowledge",
+    "question": "Which classic board game involves solving a murder using rooms, weapons and suspects?",
+    "options": [
+      "Clue",
+      "Connect 4",
+      "Monopoly",
+      "Pictionary"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-26",
+    "category": "Random Knowledge",
+    "question": "Which toy features a grid of buttons that light up in a sequence you repeat?",
+    "options": [
+      "Simon",
+      "Scrabble",
+      "Clue",
+      "UNO"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-27",
+    "category": "Random Knowledge",
+    "question": "Which toy is a cube with colored rotating squares on six faces?",
+    "options": [
+      "Rubik's Cube",
+      "UNO",
+      "Twister",
+      "Connect 4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-28",
+    "category": "Random Knowledge",
+    "question": "Which game uses a timer while players describe words without saying forbidden words?",
+    "options": [
+      "Taboo",
+      "Scrabble",
+      "UNO",
+      "Connect 4"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-29",
+    "category": "Random Knowledge",
+    "question": "Which game uses a spinning wheel with colors and body positions?",
+    "options": [
+      "Twister",
+      "Clue",
+      "Simon",
+      "Monopoly"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "random-knowledge-30",
+    "category": "Random Knowledge",
+    "question": "Which drawing-and-guessing party game uses word cards and a timer?",
+    "options": [
+      "Pictionary",
+      "Taboo",
+      "Rubik's Cube",
+      "Simon"
+    ],
+    "correct": 0
+  }
+]
