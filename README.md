@@ -12,7 +12,7 @@ A reusable, family-friendly, pub-style trivia game. Host controls the questions 
 6. In this GitHub repository, open **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, **main** and **/(root)**, then Save.
 7. Open the published site on the host's laptop/TV and click **Host a game**. Guests open the same site on phones, click **Join a game**, and enter the PIN.
 
-The app reports setup errors when Firebase is missing. No deployment or live multiplayer connection is possible until steps 1–6 are done.
+If Firebase is not configured, the site offers a playable **10-question single-device preview** using the 500-question bank. **Live multiplayer** requires steps 1–6 above.
 
 ## Notes
 
